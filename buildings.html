@@ -1,0 +1,848 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Murcia Rental Buildings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>*{box-sizing:border-box}body{margin:0}img{max-width:100%}:root{--bg:#f3f4ef;--surface:#fff;--ink:#1d221c;--muted:#5d665a;--line:#dfe3d8;--accent:#4b6b2f;--ochre:#b8862b;--good:#2f7d3e;--ok:#7a9a2e;--fair:#b8862b;--weak:#a2493b;--bar:#e6e9df;
+--display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--body:"Public Sans",ui-sans-serif,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141712;--surface:#1d211b;--ink:#e8ebe3;--muted:#a3ab9d;--line:#30362c;--accent:#9cc06b;--ochre:#e0b25a;--good:#5fbf6e;--ok:#a9c95a;--fair:#e0b25a;--weak:#e07a68;--bar:#2a2f27;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141712;--surface:#1d211b;--ink:#e8ebe3;--muted:#a3ab9d;--line:#30362c;--accent:#9cc06b;--ochre:#e0b25a;--good:#5fbf6e;--ok:#a9c95a;--fair:#e0b25a;--weak:#e07a68;--bar:#2a2f27;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);padding:12px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:860px;margin:0 auto}
+header h1{font:800 clamp(26px,6vw,40px)/1.05 var(--display);margin:8px 0 6px;text-wrap:balance}
+header p{color:var(--muted);margin:4px 0;max-width:65ch}
+.stamp{font:500 12px var(--mono);color:var(--ochre);letter-spacing:.04em;text-transform:uppercase}
+.site{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}.site a{font:600 13px var(--body);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--surface)}.site a[aria-current]{background:var(--accent);border-color:var(--accent);color:#fff}
+h2{font:700 21px var(--display);margin:28px 0 4px;display:flex;align-items:baseline;gap:8px}h2 span{font:500 13px var(--mono);color:var(--muted)}
+.note{color:var(--muted);font-size:13px;margin:0 0 8px;max-width:65ch}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:8px 0}
+summary{display:flex;gap:12px;padding:8px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.th{width:104px;height:78px;object-fit:cover;border-radius:7px;flex:none;background:var(--bar)}
+.sum{min-width:0;display:grid;gap:2px}.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.top strong{font:600 16px var(--body);font-variant-numeric:tabular-nums}
+.rank{margin-left:auto;font:500 12px var(--mono);color:var(--muted)}
+.score{font:800 15px var(--display);color:#fff;border-radius:6px;padding:1px 8px}
+.b-72{background:var(--good)}.b-60{background:var(--ok)}.b-48{background:var(--fair)}.b-0{background:var(--weak)}
+.new{font:600 11px var(--mono);color:#fff;background:var(--accent);border-radius:4px;padding:1px 6px}
+.line{font-size:14px}.mini{font-size:12px;color:var(--muted)}
+.body{padding:0 12px 12px;display:grid;gap:10px}.gal{display:flex;gap:6px;overflow-x:auto}.gal img{height:120px;border-radius:7px}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;margin:0}.feat div{min-width:0}
+.feat dt{font:500 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.feat dd{margin:0;overflow-wrap:anywhere}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:4px}.bars li{display:grid;grid-template-columns:90px 1fr 34px;align-items:center;gap:8px;font-size:13px}
+.bars i{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--accent) var(--w),var(--bar) var(--w))}.bars b{font:500 13px var(--mono);text-align:right}
+.desc{margin:0;font-size:13px;color:var(--muted)}.go{justify-self:start;font-weight:600;color:var(--accent)}
+.tools{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0 10px}
+.tools label{display:grid;gap:2px;font:500 11px var(--mono);color:var(--muted);text-transform:uppercase}
+.tools select{font:15px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+a:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.site{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}.site a{font:600 13px var(--body);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--surface)}.site a[aria-current]{background:var(--accent);border-color:var(--accent);color:#fff}</style></head><body><div class="wrap">
+<nav class="site" aria-label="Searches"><a href="index.html">Houses to buy</a><a href="rent.html">Family rental</a><a href="studios.html">Studios</a><a href="buildings.html" aria-current="page">Buildings</a></nav>
+<header><div class="stamp">Updated 3 Dec 2026, 11:11 · 61 buildings</div><h1>Buildings to rent out by the flat</h1>
+<p>Whole buildings on Idealista, pisos.com and Milanuncios under €300,000, with at least 3 homes (built, or possible by project or size), up to 1 hour's drive from Murcia city: Murcia province and the part of Alicante within reach.</p>
+<p>Score: gross yield 40, number of homes 20, one single deed 10, condition 10, price per home 10, drive time 10. Rent is the area average per m² unless the ad gives its current rent; renovation is a rough €350/m² (€700/m² for a shell). One single deed (no horizontal division) means one mortgage in one name. Always check the nota simple.</p></header>
+<h2 id="all">All buildings <span>61</span></h2>
+<div class="tools"><label>Sort by<select class="orden"><option value="score">Score</option><option value="size">Yield</option><option value="price">Price</option><option value="min">Drive</option></select></label></div>
+<div class="lista"><article class="item" data-score="84" data-price="240000" data-min="47" data-size="10"><details>
+<summary><img class="th" src="img/a33cec806c1dc4747116_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">84</span><strong>€240,000</strong><span class="rank">#1</span></div>
+<div class="line">8 homes · 10 % gross · 47 min</div>
+<div class="mini">Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/cd75ad602104c6c0bc60_0.jpg" alt="" loading="lazy"><img src="img/98fca443dc9077e07174_0.jpg" alt="" loading="lazy"><img src="img/1e298c1f63d1af1f354c_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€240,000</dd></div><div><dt>Homes</dt><dd>8 homes in the ad</dd></div><div><dt>Built area</dt><dd>180 m²</dd></div><div><dt>Rent</dt><dd>€2,000/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>10 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€30,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Renovated or new</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:85%"></i><b>8.5</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: CH2692. Santa Lucía lleva dos mil años mirando al mar. Fue barrio romano, puerto pesquero, sede de la cofradía del Nazareno. Hoy es uno de los pocos rincones de Cartagena donde todavía quedan solares con historia y capacidad de crecer. Este edificio es uno de ellos.
+La propiedad ocupa una parcela en Calle Santiago con fachada a vía amplia, rodeada de bloques consolidados de cuatro y cinco plantas. Las alturas del entorno hablan por sí solas: hay recorrido hacia arriba. El proyecto de arquitecto contempla hasta cuatro niveles con entre seis y ocho viviendas, con distribuciones de dos y tres dormitorios que responden a la demanda real de la ciudad.
+Desde la planta superior, las vistas s…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-596160935.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/111524377/" target="_blank" rel="noopener">Same building on idealista ↗</a>
+</div></details></article><article class="item" data-score="81" data-price="225000" data-min="47" data-size="9"><details>
+<summary><img class="th" src="img/8ac51e10e7c1f0b9aa2d_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">81</span><strong>€225,000</strong><span class="rank">#2</span></div>
+<div class="line">6 homes · 9 % gross · 47 min</div>
+<div class="mini">Cartagena · one deed</div></div></summary>
+<div class="body"><div class="gal"><img src="img/19503144202e0766b607_0.jpg" alt="" loading="lazy"><img src="img/30d2f6e55537a361d064_0.jpg" alt="" loading="lazy"><img src="img/ac08e10f25ddc9330a13_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€225,000</dd></div><div><dt>Homes</dt><dd>6 homes in the ad</dd></div><div><dt>Built area</dt><dd>249 m²</dd></div><div><dt>Rent</dt><dd>€1,680/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>9 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€38,000</dd></div><div><dt>Deed</dt><dd>One single property (no horizontal division): one mortgage</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:75%"></i><b>7.5</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:94%"></i><b>9.4</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: AHV-467. Título del anuncio
+Edificio completo de 5 viviendas en el casco histórico de Cartagena. Especial inversores
+Alternativa corta: Edificio de 5 viviendas junto a la Caridad. Ideal inversores
+Descripción
+Ahora Gestores Inmobiliarios vende un edificio residencial completo en la calle Villalba Corta, en pleno casco histórico de Cartagena, a un paso de la Basílica de la Caridad, de la calle Serreta y de la zona comercial y universitaria del centro.
+Se venden juntas las tres plantas de viviendas, de la primera a la tercera, con cinco inmuebles independientes y unos 249 m² en total. Los bajos no entran en la venta.
+Cómo está distribuido:
+Planta primera: dos pisos, de unos 54 m² y 41 m².…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-625939855.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="80" data-price="180000" data-min="18" data-size="14.7"><details>
+<summary><img class="th" src="img/2a867b483a16c4787775_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">80</span><strong>€180,000</strong><span class="rank">#3</span></div>
+<div class="line">5 homes (estimate) · 14.7 % gross · 18 min</div>
+<div class="mini">Alguazas</div></div></summary>
+<div class="body"><div class="gal"><img src="img/cfc97892fe7f25ad6181_0.jpg" alt="" loading="lazy"><img src="img/bb1696f2ea63528b3361_0.jpg" alt="" loading="lazy"><img src="img/b67c307985013fa53d4b_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€180,000</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>425 m²</dd></div><div><dt>Rent</dt><dd>€2,200/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>14.7 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€36,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>18 min</dd></div><div><dt>Area</dt><dd>Alguazas (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:98%"></i><b>9.8</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Ref: 152. EDIFICIO DE TRES PLANTAS EN VENTA  EN ALGUAZAS, BARRIO DEL CARMEN
+PLANTA BAJA, VIVIENDA DE UN DORMITORIO, COCINA, BAÑO COMPLETO, AMPLIO SALON, PATIO. TODO ELLO CON ACCESO AL GARAJE Y ALMACEN DENTRO DEL GARAJE.
+PLANTA PRIMERA: VIVIENDA DE TRES DORMITORIOS, COCINA CON CHIMENEA, BAÑO COMPLETO, SALON COMEDOR, DESPENSA, PATIO Y LAVADERO.
+PLANTA SEGUNDA:  TERRAZA CUBIERTA DIAFANA
+
+SE VENDE AMUEBLADO.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-alguazas-murcia/alguazas-584832119.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="76" data-price="225000" data-min="51" data-size="9.1"><details>
+<summary><img class="th" src="img/d304a6569e5f5bfe825c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">76</span><strong>€225,000</strong><span class="rank">#4</span></div>
+<div class="line">5 homes · 9.1 % gross · 51 min</div>
+<div class="mini">Calle Villalba Corta, 3, Casco Antiguo, Cartagena · one deed</div></div></summary>
+<div class="body"><div class="gal"><img src="img/0892127913bd5d78d28e_0.jpg" alt="" loading="lazy"><img src="img/6ee52a25b46b285d67e0_0.jpg" alt="" loading="lazy"><img src="img/f2b6094289daf1c81acf_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€225,000</dd></div><div><dt>Homes</dt><dd>5 homes in the ad</dd></div><div><dt>Built area</dt><dd>249 m²</dd></div><div><dt>Rent</dt><dd>€1,700/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>9.1 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€45,000</dd></div><div><dt>Deed</dt><dd>One single property (no horizontal division): one mortgage</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>51 min</dd></div><div><dt>Area</dt><dd>Calle Villalba Corta, 3, Casco Antiguo, Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:76%"></i><b>7.6</b></li><li><span>Homes</span><i style="--w:85%"></i><b>8.5</b></li><li><span>One deed</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:80%"></i><b>8.0</b></li><li><span>Drive</span><i style="--w:38%"></i><b>3.8</b></li></ul>
+<p class="desc">Edificio completo de 5 viviendas en el casco histórico de Cartagena, junto a la Caridad. Especial inversores. Ahora Gestores Inmobiliarios vende un edificio residencial en la calle Villalba Corta, en pleno casco histórico de Cartagena, a un paso de la Basílica de la Caridad, de la calle Serreta y de la zona comercial y universitaria del centro. Se venden juntas las tres plantas de viviendas, de la primera a la tercera: cinco inmuebles independientes con unos 249 m² en total. Los bajos no entran en la venta. Distribución: - Planta primera: dos pisos, de unos 54 m² y 41 m². - Planta segunda: una vivienda de unos 95 m² que ocupa toda la planta, con mirador a la calle, salón, comedor, varios dor…</p>
+<a class="go" href="https://www.idealista.com/inmueble/113095543/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="76" data-price="160000" data-min="41" data-size="10.5"><details>
+<summary><img class="th" src="img/478b6e8003ec9fb98bda_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">76</span><strong>€160,000</strong><span class="rank">#5</span></div>
+<div class="line">4 homes · 10.5 % gross · 41 min</div>
+<div class="mini">Catral</div></div></summary>
+<div class="body"><div class="gal"><img src="img/36c5d3c96d7159034fe3_0.jpg" alt="" loading="lazy"><img src="img/ab8544e90d2779bcd64e_0.jpg" alt="" loading="lazy"><img src="img/6beaf909a6abde552ec9_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€160,000</dd></div><div><dt>Homes</dt><dd>4 homes in the ad</dd></div><div><dt>Built area</dt><dd>220 m²</dd></div><div><dt>Rent</dt><dd>€1,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>10.5 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€40,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>41 min</dd></div><div><dt>Area</dt><dd>Catral (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:89%"></i><b>8.9</b></li><li><span>Homes</span><i style="--w:70%"></i><b>7.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:90%"></i><b>9.0</b></li><li><span>Drive</span><i style="--w:58%"></i><b>5.8</b></li></ul>
+<p class="desc">Ref: edicatr. En el corazon de Catral junto a Consum excelente oportunidad para inversores para realizar 2 amplias viviendas o reformar para 4 apartamentos.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-catral-alicante/catral-546849070.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/108526768/" target="_blank" rel="noopener">Same building on idealista ↗</a>
+</div></details></article><article class="item" data-score="75" data-price="198000" data-min="58" data-size="9.1"><details>
+<summary><img class="th" src="img/3ca5cf21b8ae4232a38b_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">75</span><strong>€198,000</strong><span class="rank">#6</span></div>
+<div class="line">6 homes · 9.1 % gross · 58 min</div>
+<div class="mini">Hondon de las Nieves</div></div></summary>
+<div class="body"><div class="gal"><img src="img/41ebc26e06399c8fc256_0.jpg" alt="" loading="lazy"><img src="img/dee1dde6a28a66e23b66_0.jpg" alt="" loading="lazy"><img src="img/ead9bb6585a8d35610c8_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€198,000</dd></div><div><dt>Homes</dt><dd>6 homes in the ad</dd></div><div><dt>Built area</dt><dd>66 m²</dd></div><div><dt>Rent</dt><dd>€1,500/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>9.1 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€33,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>58 min</dd></div><div><dt>Area</dt><dd>Hondon de las Nieves (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:76%"></i><b>7.6</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:24%"></i><b>2.4</b></li></ul>
+<p class="desc">Ref: 07196. Grupo Coves presenta esta exclusiva promoción de 6 viviendas de 1, 2 y 3 dormitorios con plaza de aparcamiento incluida, ubicada en la tranquila y bien comunicada calle Tomás Bordera, en el corazón de Hondón de las Nieves. Una oportunidad única para vivir rodeado de naturaleza sin renunciar al confort y las calidades de una vivienda moderna.
+
+Cada apartamento ha sido diseñado con una cuidada selección de materiales: pavimento porcelánico de gran formato o tarima sintética tipo Parador, puertas lacadas en blanco, armarios monoblock con acabado textil, cocinas equipadas con encimeras de granito o silestone, y climatización por conductos con preinstalación de aire acondicionado.
+
+La…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-hondon-de-las-nieves-alicante/hondon-de-las-nieves-el-fondo-de-les-545413755.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="74" data-price="80000" data-min="32" data-size="12.7"><details>
+<summary><img class="th" src="img/dd8f4721085a8b2e6251_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">74</span><strong>€80,000</strong><span class="rank">#7</span></div>
+<div class="line">4 homes · 12.7 % gross · 32 min</div>
+<div class="mini">Abaran</div></div></summary>
+<div class="body"><div class="gal"><img src="img/983db17c5060e3e322d8_0.jpg" alt="" loading="lazy"><img src="img/46a7daef918f91c5c5d5_0.jpg" alt="" loading="lazy"><img src="img/1a4bc1e07a14d0811057_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€80,000</dd></div><div><dt>Homes</dt><dd>4 homes in the ad</dd></div><div><dt>Built area</dt><dd>550 m²</dd></div><div><dt>Rent</dt><dd>€2,880/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>12.7 %</dd></div><div><dt>Renovation estimate</dt><dd>€193,000</dd></div><div><dt>Price per home</dt><dd>€68,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>32 min</dd></div><div><dt>Area</dt><dd>Abaran (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Homes</span><i style="--w:70%"></i><b>7.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:38%"></i><b>3.8</b></li><li><span>Drive</span><i style="--w:76%"></i><b>7.6</b></li></ul>
+<p class="desc">Ref: RML-02493. ¡NUEVO A LA VENTA EN REMAX!
+
+¡Gran oportunidad para inversores! Se vende pack completo de 4 viviendas y 3 locales comerciales, ubicados en un mismo edificio en pleno centro de Abarán.
+
+ Características del conjunto:
+- 3 locales comerciales a pie de calle, en buen estado y listos para su uso.
+- 4 viviendas (2 en primera planta, 1 en segunda y 1 en tercera), todas para reformar, ofreciendo múltiples posibilidades de revalorización.
+- Ubicación privilegiada en el centro de Abarán, con gran visibilidad y accesibilidad.
+
+ Ideal para quienes buscan una inversión con gran potencial de rentabilidad, ya sea para alquiler o reventa tras reforma.
+
+ Más información y visitas: Contacta ah…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-abaran-murcia/abaran-539647165.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="74" data-price="200000" data-min="44" data-size="11.9"><details>
+<summary><img class="th" src="img/bf0469bfae806b100cbe_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">74</span><strong>€200,000</strong><span class="rank">#8</span></div>
+<div class="line">3 homes · 11.9 % gross · 44 min</div>
+<div class="mini">Pliego</div></div></summary>
+<div class="body"><div class="gal"><img src="img/e6649773e926434d2045_0.jpg" alt="" loading="lazy"><img src="img/6220381165e6f27f983c_0.jpg" alt="" loading="lazy"><img src="img/8bc101d50aa80e3fbaf5_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€200,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>383 m²</dd></div><div><dt>Rent</dt><dd>€1,980/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>11.9 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€67,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Renovated or new</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>44 min</dd></div><div><dt>Area</dt><dd>Pliego (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:99%"></i><b>9.9</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Price per home</span><i style="--w:40%"></i><b>4.0</b></li><li><span>Drive</span><i style="--w:52%"></i><b>5.2</b></li></ul>
+<p class="desc">AFS Casas y Fincas pone a la venta esta magnífica casona rehabilitada en pleno casco antiguo de Mula, una excelente oportunidad para inversores que buscan un inmueble con varias unidades independientes y un gran potencial de rentabilidad. El edificio, con aproximadamente 385 m² construidos, fue rehabilitado hace unos años conservando su carácter tradicional y adaptándolo para albergar tres apartamentos completamente independientes. La vivienda de la planta baja dispone de dos dormitorios, un cuarto de baño, un aseo, salón, cocina independiente y un agradable patio privado. Por su parte, los apartamentos de la primera y segunda planta cuentan, cada uno, con tres dormitorios, un cuarto de baño…</p>
+<a class="go" href="https://www.idealista.com/inmueble/112130541/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="71" data-price="215000" data-min="41" data-size="12.5"><details>
+<summary><img class="th" src="img/66d388ef268a87babba8_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">71</span><strong>€215,000</strong><span class="rank">#9</span></div>
+<div class="line">4 homes (estimate) · 12.5 % gross · 41 min</div>
+<div class="mini">Catral</div></div></summary>
+<div class="body"><div class="gal"><img src="img/189efeca2c13c53a313c_0.jpg" alt="" loading="lazy"><img src="img/0414a31f6e8c0e187fac_0.jpg" alt="" loading="lazy"><img src="img/1ce9a87e72b1b7133708_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€215,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>350 m²</dd></div><div><dt>Rent</dt><dd>€2,240/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>12.5 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€54,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>41 min</dd></div><div><dt>Area</dt><dd>Catral (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:63%"></i><b>6.3</b></li><li><span>Drive</span><i style="--w:58%"></i><b>5.8</b></li></ul>
+<p class="desc">Ref: 0062. Presentamos este gran almacén a muy poca distancia del centro del pueblo de Catral.
+El almacén se distribuye en diferentes estancias.
+La parte mas grande y cubierta dispone de aseo completo, gran puerta corredera y salida al patio.
+El patio de gran tamaño está ubicado en la parte central de la propiedad.
+Otras dos dependencias están ubicadas en el patio a modo de trasteros.
+Puerta de garaje en ambos lados de la propiedad ya que tiene acceso por dos calles.
+Luz conectada y agua.
+Esta propiedad tiene mucho potencial como almacén, gran vivienda con garaje y espacio exterior.
+No dude en llamarnos para organizar una visita con nosotros sin compromiso.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-catral-alicante/catral-521448590.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="71" data-price="270000" data-min="47" data-size="14.4"><details>
+<summary><img class="th" src="img/5f230cf0063486d94dc3_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">71</span><strong>€270,000</strong><span class="rank">#10</span></div>
+<div class="line">5 homes (estimate) · 14.4 % gross · 47 min</div>
+<div class="mini">Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/f6f10a1f4c404e1f9926_0.jpg" alt="" loading="lazy"><img src="img/62efdcb29b588c94f0b7_0.jpg" alt="" loading="lazy"><img src="img/865c6a37d1a518f05a6e_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€270,000</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>481 m²</dd></div><div><dt>Rent</dt><dd>€3,250/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>14.4 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€54,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:63%"></i><b>6.3</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: 312-2547. Edificio parcela urbana en BARRIO PERAL, con 481 m² construidos, 450 m² útiles, 2 aseos, buen estado, exterior. Atencion , constructor o inversor , aqui tienes una buena inversion , como bajo comercial o para construir ya que e puede hacer un buen encuadre para hacer pisos y bajo comercial o duplex , en una zona con mucha solicitud de viviendas, 
+el bajo tiene 481 Metr. de los cuales no pierde ni exige el ayuntamiento ningun retranqueo , se puede aprobechar toda la zona de suelo , una altura y bohardilla . la zona se compone de , negocios cercanos,bancos , farmacias , parada de autobus enfrente , el consum  a muy pocos metros , institutos , y colegios .
+bajos comerciales en ca…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-509341116.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-546298604.htm" target="_blank" rel="noopener">Same building on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/104339001/" target="_blank" rel="noopener">Same building on idealista ↗</a>
+</div></details></article><article class="item" data-score="70" data-price="289900" data-min="17" data-size="11.2"><details>
+<summary><img class="th" src="img/a275d8597ff34696a839_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">70</span><strong>€289,900</strong><span class="rank">#11</span></div>
+<div class="line">3 homes · 11.2 % gross · 17 min</div>
+<div class="mini">Avenida los Vicentes, Las Torres de Cotillas</div></div></summary>
+<div class="body"><div class="gal"><img src="img/d24986a58f25f483b5a3_0.jpg" alt="" loading="lazy"><img src="img/7cae3ae5ffa7ae7b3e5b_0.jpg" alt="" loading="lazy"><img src="img/a8152162fded5c7b5405_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€289,900</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>560 m²</dd></div><div><dt>Rent</dt><dd>€2,700/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>11.2 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€97,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>17 min</dd></div><div><dt>Area</dt><dd>Avenida los Vicentes, Las Torres de Cotillas (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:94%"></i><b>9.4</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:3%"></i><b>0.3</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">¡ATENCION INVERSORES! En Rollo Consultores Inmobiliarios le presentamos este edificio (sin el bajo comercial) situado en el centro del pueblo de Torres de Cotillas. Este inmueble de inversión se vende toda la primera planta, segunda planta con planta cubierta y zona de zaguán de este edificio, con posibilidad de instalación de ascensor, ya que cuenta con el hueco del mismo, dando servicio a todas las plantas. En la unidad de venta se ofrecen los siguientes inmuebles: 1)Vivienda en 1ª Planta: este inmueble cuenta con 3 dormitorios y dos baños. Hogar totalmente acabado y listo para entrar a vivir y disponer desde el inicio de una alta rentabilidad. Acabados con puertas de madera maciza de robl…</p>
+<a class="go" href="https://www.idealista.com/inmueble/112634946/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="67" data-price="149000" data-min="12" data-size="11.1"><details>
+<summary><img class="th" src="img/318777d496626a17c3a7_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">67</span><strong>€149,000</strong><span class="rank">#12</span></div>
+<div class="line">4 homes (estimate) · 11.1 % gross · 12 min</div>
+<div class="mini">Calle Transformador, 39, Torreagüera, Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/54ec92a93810cb260a68_0.jpg" alt="" loading="lazy"><img src="img/8102dfd1e698e5d956b6_0.jpg" alt="" loading="lazy"><img src="img/c82d9d9c6423c4611d09_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€149,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>350 m²</dd></div><div><dt>Rent</dt><dd>€2,520/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>11.1 %</dd></div><div><dt>Renovation estimate</dt><dd>€123,000</dd></div><div><dt>Price per home</dt><dd>€68,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>12 min</dd></div><div><dt>Area</dt><dd>Calle Transformador, 39, Torreagüera, Murcia (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:93%"></i><b>9.3</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:38%"></i><b>3.8</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Venta de edificio, planta baja destinada a garaje o local comercial, 1 planta piso de 123 metros, 2 planta piso de 122 metros y terraza. El edificio necesita reformas.</p>
+<a class="go" href="https://www.idealista.com/inmueble/110720342/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="66" data-price="200000" data-min="37" data-size="9.2"><details>
+<summary><img class="th" src="img/3aa754670949c197ee2b_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">66</span><strong>€200,000</strong><span class="rank">#13</span></div>
+<div class="line">3 homes · 9.2 % gross · 37 min</div>
+<div class="mini">Mula</div></div></summary>
+<div class="body"><div class="gal"><img src="img/e40191083c1a131f6209_0.jpg" alt="" loading="lazy"><img src="img/9e71af466aff7d609c44_0.jpg" alt="" loading="lazy"><img src="img/e27bb4a557cf4be1b606_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€200,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>383 m²</dd></div><div><dt>Rent</dt><dd>€1,530/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>9.2 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€67,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Renovated or new</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>37 min</dd></div><div><dt>Area</dt><dd>Mula (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:77%"></i><b>7.7</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Price per home</span><i style="--w:40%"></i><b>4.0</b></li><li><span>Drive</span><i style="--w:66%"></i><b>6.6</b></li></ul>
+<p class="desc">Ref: 240720261. AFS Casas y Fincas pone a la venta esta magnífica casona rehabilitada en pleno casco antiguo de Mula, una excelente oportunidad para inversores que buscan un inmueble con varias unidades independientes y un gran potencial de rentabilidad. El edificio, con aproximadamente 385 m² construidos, fue rehabilitado hace unos años conservando su carácter tradicional y adaptándolo para albergar tres apartamentos completamente independientes.
+La vivienda de la planta baja dispone de dos dormitorios, un cuarto de baño, un aseo, salón, cocina independiente y un agradable patio privado. Por su parte, los apartamentos de la primera y segunda planta cuentan, cada uno, con tres dormitorios, …</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-mula-murcia/mula-607512938.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="66" data-price="200000" data-min="36" data-size="9.1"><details>
+<summary><img class="th" src="img/95bd09f54afacb2abd07_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">66</span><strong>€200,000</strong><span class="rank">#14</span></div>
+<div class="line">4 homes (estimate) · 9.1 % gross · 36 min</div>
+<div class="mini">Mula</div></div></summary>
+<div class="body"><div class="gal"><img src="img/cb2b10c1361890401874_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€200,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>383 m²</dd></div><div><dt>Rent</dt><dd>€1,520/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>9.1 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€50,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Renovated or new</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>36 min</dd></div><div><dt>Area</dt><dd>Mula (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:76%"></i><b>7.6</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Price per home</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Drive</span><i style="--w:68%"></i><b>6.8</b></li></ul>
+<p class="desc">Afs casas y fincas pone a la venta esta magnífica casona rehabilitada en pleno casco antiguo de mula,...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-mula_centro_urbano-65868476912_103200/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="64" data-price="250000" data-min="37" data-size="10.5"><details>
+<summary><img class="th" src="img/d67c119775ed74a6d841_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">64</span><strong>€250,000</strong><span class="rank">#15</span></div>
+<div class="line">6 homes (estimate) · 10.5 % gross · 37 min</div>
+<div class="mini">Orihuela</div></div></summary>
+<div class="body"><div class="gal"><img src="img/5a5b4c9c09ea7907523d_0.jpg" alt="" loading="lazy"><img src="img/ecf3709d327fe0a1985a_0.jpg" alt="" loading="lazy"><img src="img/64f298e884903620643f_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€250,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>578 m²</dd></div><div><dt>Rent</dt><dd>€3,960/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>10.5 %</dd></div><div><dt>Renovation estimate</dt><dd>€202,000</dd></div><div><dt>Price per home</dt><dd>€75,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>37 min</dd></div><div><dt>Area</dt><dd>Orihuela (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:89%"></i><b>8.9</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:29%"></i><b>2.9</b></li><li><span>Drive</span><i style="--w:66%"></i><b>6.6</b></li></ul>
+<p class="desc">Ref: 5800. En el casco histórico de Orihuela se encuentra este edificio en venta.
+Año de construcción 1920
+Clase: Urbano
+Parcela de 124 m2
+Actualmente dispone de local comercial y 3 plantas
+Local comercial de 74 m2 
+Planta primera, planta segunda y planta tercera esta destinado a vivienda, dispone de 474 m2 en total. Cada planta cuenta con unos 158 m2 por vivienda . Estas plantas están para reformar.
+Tiene acceso por la calle mayor Ramon y Cajal y Calle Doctor José María Sarget. A 50 metros del Palacio episcopal y de la Catedral de Orihuela.
+
+No dude en contactar con nosotros para recibir más información y solicite una visita sin compromiso.
+
+#Orihuela 693338352
+inmobiliaria@daya…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-orihuela-alicante/orihuela-530875065.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="64" data-price="179000" data-min="48" data-size="11.1"><details>
+<summary><img class="th" src="img/ae2bf616385b33d0bb36_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">64</span><strong>€179,000</strong><span class="rank">#16</span></div>
+<div class="line">3 homes (estimate) · 11.1 % gross · 48 min</div>
+<div class="mini">Bullas</div></div></summary>
+<div class="body"><div class="gal"><img src="img/7ab3863f7b3bcfe18cde_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€179,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>315 m²</dd></div><div><dt>Rent</dt><dd>€1,650/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>11.1 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€60,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>48 min</dd></div><div><dt>Area</dt><dd>Bullas (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:93%"></i><b>9.3</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:52%"></i><b>5.2</b></li><li><span>Drive</span><i style="--w:44%"></i><b>4.4</b></li></ul>
+<p class="desc">� edificio con gran potencial en pleno centro de bullas � calle rosales Se vende edificio de 315 m² construidos, distribuidos en t...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-bullas_centro_urbano-62593238040_106500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="64" data-price="250000" data-min="60" data-size="11.2"><details>
+<summary><img class="th" src="img/2130e606cb58b24d474b_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">64</span><strong>€250,000</strong><span class="rank">#17</span></div>
+<div class="line">3 homes · 11.2 % gross · 60 min</div>
+<div class="mini">Calle Poniente s/n, Cehegin</div></div></summary>
+<div class="body">
+<dl class="feat"><div><dt>Price</dt><dd>€250,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>450 m²</dd></div><div><dt>Rent</dt><dd>€2,340/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>11.2 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€83,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>60 min</dd></div><div><dt>Area</dt><dd>Calle Poniente s/n, Cehegin (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:94%"></i><b>9.4</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:20%"></i><b>2.0</b></li><li><span>Drive</span><i style="--w:20%"></i><b>2.0</b></li></ul>
+<p class="desc">Edifico de tres viviendas, con garaje y trastero. Opción interesante para promotores y constructores.</p>
+<a class="go" href="https://www.idealista.com/inmueble/39586730/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="63" data-price="65000" data-min="27" data-size="36.9"><details>
+<summary><img class="th" src="img/7e3b936a2499b5374b3c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">63</span><strong>€65,000</strong><span class="rank">#18</span></div>
+<div class="line"><b>Check:</b> 8 homes · 36.9 % gross · 27 min</div>
+<div class="mini">Abanilla</div></div></summary>
+<div class="body"><div class="gal"><img src="img/cfebaaa1719308a46054_0.jpg" alt="" loading="lazy"><img src="img/3434fa2e5703210c3440_0.jpg" alt="" loading="lazy"><img src="img/e18b4a142426d2fed216_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€65,000</dd></div><div><dt>Homes</dt><dd>8 homes in the ad</dd></div><div><dt>Built area</dt><dd>80 m²</dd></div><div><dt>Rent</dt><dd>€2,000/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>36.9 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€8,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>27 min</dd></div><div><dt>Area</dt><dd>Abanilla (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:86%"></i><b>8.6</b></li></ul>
+<p class="desc">Ref: 39. 8 APARTAMENTOS TURISTICOS EN LOS BAÑOS DE FORTUNA
+JUNTO A BALNEARIO LA LEANA
+APARTAMENTOS DE DOS DORMITORIOS, UN BAÑO, COCINA SALON, BALCON, LAVADERO. TOTALMENTE EQUIPADOS DE MUEBLES Y ELECTRODOMESTICOS Y CON AIRE ACONDICIONADO.
+DIPONEN TAMBIEN DE ZONA DE APARCAMIENTO Y BARBACOA, TODO CON UNAS MARAVILLOSAS VISTAS ENUN ENTORNO TRANQUILO Y AGRADABLE. A POCOS METROS DEL BALNEARIO DE AGUAS TERMALES LA LEANA.
+VENTA DE UN APARTAMENTO: 65.000 €
+BLOQUE DE CUATRO APARTAMENTOS: A 55.000 € CADA UNO
+BLOQUE DE OCHO APARTAMENTOS: A 50.000 € CADA UNO
+UNA GRAN OPORTUNIDAD DE OBTENER UNA RESIDENCIA VACACIONAL EN UN LUGAR EXCEPECIONAL. 
+TAMBIEN IDEAL PARA INVERSORES</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-abanilla-murcia/abanilla-491340667.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="63" data-price="285000" data-min="58" data-size="10.1"><details>
+<summary><img class="th" src="img/f1fbc289aa7a86040615_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">63</span><strong>€285,000</strong><span class="rank">#19</span></div>
+<div class="line">5 homes (estimate) · 10.1 % gross · 58 min</div>
+<div class="mini">Novelda</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a2b0f07322be6b4316cc_0.jpg" alt="" loading="lazy"><img src="img/7e3f4f6449618d51f0b7_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€285,000</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>500 m²</dd></div><div><dt>Rent</dt><dd>€2,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>10.1 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€57,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>58 min</dd></div><div><dt>Area</dt><dd>Novelda (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:86%"></i><b>8.6</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:58%"></i><b>5.8</b></li><li><span>Drive</span><i style="--w:24%"></i><b>2.4</b></li></ul>
+<p class="desc">Edificio distribuido sotano de 150 metros, planta baja bar, primera planta vivienda distribuida cocina americana salón abierto, t...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-novelda_centro_urbano-30862321012_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="60" data-price="265000" data-min="20" data-size="8.3"><details>
+<summary><img class="th" src="img/33ff88ab922758e9ff0c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">60</span><strong>€265,000</strong><span class="rank">#20</span></div>
+<div class="line">4 homes (estimate) · 8.3 % gross · 20 min</div>
+<div class="mini">Calle Portichuelo, Lorqui · rented</div></div></summary>
+<div class="body"><div class="gal"><img src="img/19c04ab5fbb3653f4ea9_0.jpg" alt="" loading="lazy"><img src="img/5cdf8e6db19105aa3dc0_0.jpg" alt="" loading="lazy"><img src="img/78ba45c21681dc804d32_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€265,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>350 m²</dd></div><div><dt>Rent</dt><dd>€1,840/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>8.3 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€66,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Yes, says so in the ad</dd></div><div><dt>Drive to Murcia</dt><dd>20 min</dd></div><div><dt>Area</dt><dd>Calle Portichuelo, Lorqui (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:42%"></i><b>4.2</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">ATENCION INVERSIONISTAS. Se vende con EXCLUSIVA un edificio arrendado por 5 años pagando, finalizando el contrato en agosto del 2.030, en la actualidad se paga 2.000, 00€ mensuales de renta, el alquiler es con una empresa siendo el gerente uno de los tres socios de la mercantil C. B que es propietaria. Esta renta irá subiendo según IPC ANUAL. El edificio esta compuesto por planta baja, primera, segunda y tercera planta con terraza, tiene montacargas instalado y escaleras de acceso a todas las plantas. El edificio esta en perfecto estado de conservación, en el centro de Lorqui. No lo dude y visite este inmueble, usted compra y al mes siguiente ya esta sacando un arrendamiento de 2.000, 00€...…</p>
+<a class="go" href="https://www.idealista.com/inmueble/110322856/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="60" data-price="177000" data-min="14" data-size="6.9"><details>
+<summary><img class="th" src="img/1dc44ed92abda5899182_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">60</span><strong>€177,000</strong><span class="rank">#21</span></div>
+<div class="line">3 homes · 6.9 % gross · 14 min</div>
+<div class="mini">Alcantarilla</div></div></summary>
+<div class="body"><div class="gal"><img src="img/868fb8b3f41e739af44b_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€177,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>182 m²</dd></div><div><dt>Rent</dt><dd>€1,020/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>6.9 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€59,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Renovated or new</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>14 min</dd></div><div><dt>Area</dt><dd>Alcantarilla (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:49%"></i><b>4.9</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Price per home</span><i style="--w:54%"></i><b>5.4</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Ref: OV00204. ¡OPORTUNIDAD PARA INVERSORES EN ALCANTARILLA!
+3 APARTAMENTOS DE UN DORMITORIO CON BAÑO, en un edificio de obra nueva, de 68, 58 Y 56 M2.
+Pisos disponibles para terminar obra: 1ºA, 2ºA y 2ºB
+Contacta con nosotros, estamos disponibles en nuestro whatsapp 695-792924
+% 0 Comisión honorarios.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-alcantarilla-murcia/alcantarilla-573952120.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="59" data-price="260000" data-min="37" data-size="24.6"><details>
+<summary><img class="th" src="img/f587de2559230a540ff6_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">59</span><strong>€260,000</strong><span class="rank">#22</span></div>
+<div class="line"><b>Check:</b> 6 homes · 24.6 % gross · 37 min</div>
+<div class="mini">Orihuela</div></div></summary>
+<div class="body"><div class="gal"><img src="img/ffc67187e510a816ed03_0.jpg" alt="" loading="lazy"><img src="img/b5bb716fb127c9bccb2e_0.jpg" alt="" loading="lazy"><img src="img/4b9a59e35929a04b346e_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€260,000</dd></div><div><dt>Homes</dt><dd>6 homes in the ad</dd></div><div><dt>Built area</dt><dd>789 m²</dd></div><div><dt>Rent</dt><dd>€5,340/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>24.6 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€43,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>37 min</dd></div><div><dt>Area</dt><dd>Orihuela (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:84%"></i><b>8.4</b></li><li><span>Drive</span><i style="--w:66%"></i><b>6.6</b></li></ul>
+<p class="desc">Ref: 14325. PROPIEDAD UBICADA EN EL CENTRO DE ORIHUELA CIUDAD, IDEAL PARA CONTRUIR 6 VIVIENDAS 
+
+Se trata de una casa de 735 m2 construidos en la Calle Mayor de Orihuela (Ramón y Cajal) 
+
+700 m² útiles
+Amplios salones
+8 dormitorios
+4 baños
+
+Idónea como inversión para hacer varias viviendas.
+
+Esta sensacional casa fue construida hace solo 1900 años en Orihuela. 
+
+Sus 735 m2 ofrecen un espacio moderno y de concepto abierto.
+
+Características:
+
+- La vivienda está distribuida en 3 Plantas de 263m2 cada una de ellas, con 2 locales a pie de calle, dispone de 8 habitaciones y 4 baños.
+- Confortable salón-comedor amplio y luminoso, creando un precioso y único espacio.
+- Reforma tot…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-orihuela-alicante/orihuela-600497362.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="59" data-price="164000" data-min="28" data-size="26"><details>
+<summary><img class="th" src="img/6535e3714d810dee161f_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">59</span><strong>€164,000</strong><span class="rank">#23</span></div>
+<div class="line"><b>Check:</b> 5 homes · 26 % gross · 28 min</div>
+<div class="mini">Campos del Rio</div></div></summary>
+<div class="body"><div class="gal"><img src="img/8e884e17518631895717_0.jpg" alt="" loading="lazy"><img src="img/83e094b4784a4b440b84_0.jpg" alt="" loading="lazy"><img src="img/58efdf29b42ffedeab52_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€164,000</dd></div><div><dt>Homes</dt><dd>5 homes in the ad</dd></div><div><dt>Built area</dt><dd>679 m²</dd></div><div><dt>Rent</dt><dd>€3,550/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>26 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€33,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>28 min</dd></div><div><dt>Area</dt><dd>Campos del Rio (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:85%"></i><b>8.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:84%"></i><b>8.4</b></li></ul>
+<p class="desc">Ref: 41569. EDIFICIO DEDICADO A 5 VIVIENDAS , 5 GARAJES Y 2 TRASTEROS, SUPERFICIE CONTRUIDA DE VIVIENDAS 543,12 M2T, EN EL EJE PRINCIPAL DEL EDIFICIO</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-campos-del-rio-murcia/campos-del-rio-564131570.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-campos_del_rio_centro_urbano-58413265251_100500/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="59" data-price="245000" data-min="47" data-size="10.3"><details>
+<summary><img class="th" src="img/6f98a3617caffdde0b1c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">59</span><strong>€245,000</strong><span class="rank">#24</span></div>
+<div class="line">3 homes (estimate) · 10.3 % gross · 47 min</div>
+<div class="mini">Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/13ad945acb30db6cf104_0.jpg" alt="" loading="lazy"><img src="img/16785f6cf8bcb0465389_0.jpg" alt="" loading="lazy"><img src="img/f1618046243a85206099_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€245,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>310 m²</dd></div><div><dt>Rent</dt><dd>€2,100/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>10.3 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€82,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:87%"></i><b>8.7</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:21%"></i><b>2.1</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: 4468. EDIFICIO EN VENTA EN PLENO CENTRO, PRÓXIMO A PLAZA JUAN XXIII. Excelente oportunidad de inversión en una de las zonas más céntricas de Cartagena, situado en Calle San Fernando, a escasos metros de Plaza Juan XXIII. El edificio cuenta con una superficie construida total aproximada de 310 m², distribuida de la siguiente forma: Planta baja: amplio local comercial de aproximadamente 120 m², totalmente acondicionado para actividad comercial. Primera planta: vivienda de aproximadamente 95 m². Segunda planta: vivienda de aproximadamente 95 m². El inmueble dispone de Informe de Evaluación del Edificio favorable. Una propiedad con múltiples posibilidades, ideal tanto para inversores que bu…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-617509407.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/112695349/" target="_blank" rel="noopener">Same building on idealista ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-nucleo_urbano_casco_antiguo30201-67569021894_101800/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="57" data-price="265000" data-min="46" data-size="8.7"><details>
+<summary><img class="th" src="img/2b3eed71ef8c1bd88f93_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">57</span><strong>€265,000</strong><span class="rank">#25</span></div>
+<div class="line">3 homes · 8.7 % gross · 46 min</div>
+<div class="mini">Calle Carmen Conde, 10, Centro, San Miguel de Sali</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a6d7733bff55701a7e26_0.jpg" alt="" loading="lazy"><img src="img/6d767ae52e34827d6e1f_0.jpg" alt="" loading="lazy"><img src="img/ea1d4fc21ad55f7b4711_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€265,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>300 m²</dd></div><div><dt>Rent</dt><dd>€1,920/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>8.7 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€88,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>46 min</dd></div><div><dt>Area</dt><dd>Calle Carmen Conde, 10, Centro, San Miguel de Salinas (Alicante)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:72%"></i><b>7.2</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:14%"></i><b>1.4</b></li><li><span>Drive</span><i style="--w:48%"></i><b>4.8</b></li></ul>
+<p class="desc">EDIFICIO COMPLETO CON 3 APARTAMENTOS, SÓTANO Y GRAN TERRAZA EN LA AZOTEA – SAN MIGUEL DE SALINAS ¡Excelente oportunidad de inversión en el corazón de San Miguel de Salinas! Se vende edificio completo que cuenta con tres apartamentos independientes, además de un sótano acondicionado como vivienda, que ofrece un gran potencial adicional tras una reforma. Uno de los grandes atractivos de esta propiedad es su magnífica terraza en la azotea, desde donde se pueden disfrutar de impresionantes vistas panorámicas hacia Torrevieja y las famosas lagunas salinas. Ubicación privilegiada: situado en pleno centro de San Miguel de Salinas, con todos los servicios, comercios, restaurantes y comodidades a poc…</p>
+<a class="go" href="https://www.idealista.com/inmueble/112990624/" target="_blank" rel="noopener">Open the listing on idealista ↗</a><a class="go" href="https://www.idealista.com/inmueble/110626061/" target="_blank" rel="noopener">Same building on idealista ↗</a>
+</div></details></article><article class="item" data-score="57" data-price="180000" data-min="54" data-size="15.6"><details>
+<summary><img class="th" src="img/6fd63086300082c32491_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">57</span><strong>€180,000</strong><span class="rank">#26</span></div>
+<div class="line"><b>Check:</b> 6 homes · 15.6 % gross · 54 min</div>
+<div class="mini">Calle Progreso, 3, La Unión, La Union</div></div></summary>
+<div class="body"><div class="gal"><img src="img/d62493226d47e13b389d_0.jpg" alt="" loading="lazy"><img src="img/7178f3d0e73a5738ac46_0.jpg" alt="" loading="lazy"><img src="img/e9b7095031212db86812_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€180,000</dd></div><div><dt>Homes</dt><dd>6 homes in the ad</dd></div><div><dt>Built area</dt><dd>455 m²</dd></div><div><dt>Rent</dt><dd>€2,340/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>15.6 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€30,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>54 min</dd></div><div><dt>Area</dt><dd>Calle Progreso, 3, La Unión, La Union (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:32%"></i><b>3.2</b></li></ul>
+<p class="desc">Hubo un tiempo en el que esta fachada miraba con orgullo el corazón palpitante de La Unión... Justo enfrente de la actual comisaría de policía, en la Calle Progreso 3, se alzaba este **edificio señorial**, testigo del bullicio minero, de paseos en tardes doradas, de vecinos que saludaban desde sus balcones de hierro forjado. Construido en 1901, aún conserva esa esencia de tiempos mejores, esperando renacer con una nueva historia. Hoy, este edificio emblemático se ofrece al inversor con visión, al amante de la arquitectura con alma, al empresario que sabe ver más allá de las paredes desconchadas. Porque lo que aquí se vende no es solo ladrillo y proyecto: es la oportunidad de devolver la vida…</p>
+<a class="go" href="https://www.idealista.com/inmueble/107837090/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="57" data-price="138900" data-min="13" data-size="6.5"><details>
+<summary><img class="th" src="img/84fba41b8925f709e026_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">57</span><strong>€138,900</strong><span class="rank">#27</span></div>
+<div class="line">3 homes · 6.5 % gross · 13 min</div>
+<div class="mini">Alcantarilla</div></div></summary>
+<div class="body"><div class="gal"><img src="img/8380620f22924fe6ee67_0.jpg" alt="" loading="lazy"><img src="img/9fc767651a59569921e9_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€138,900</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>68 m²</dd></div><div><dt>Rent</dt><dd>€750/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>6.5 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€46,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>13 min</dd></div><div><dt>Area</dt><dd>Alcantarilla (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:43%"></i><b>4.3</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:78%"></i><b>7.8</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Edificio compuesto por tres viviendas y tres plazas de garaje, ubicado en alcantarilla. Se trata de una construcción de tres plant...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-alcantarilla_centro_urbano-63429494794_194200/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="56" data-price="205000" data-min="58" data-size="22"><details>
+<summary><img class="th" src="img/d73b7ffe0fad7ff89bb6_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">56</span><strong>€205,000</strong><span class="rank">#28</span></div>
+<div class="line"><b>Check:</b> 15 homes · 22 % gross · 58 min</div>
+<div class="mini">Hondon de las Nieves</div></div></summary>
+<div class="body"><div class="gal"><img src="img/cc3069e974099c56abfe_0.jpg" alt="" loading="lazy"><img src="img/3d6a02fbfb3671f7681e_0.jpg" alt="" loading="lazy"><img src="img/1108c48e9e251a969f5a_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€205,000</dd></div><div><dt>Homes</dt><dd>15 homes in the ad</dd></div><div><dt>Built area</dt><dd>83 m²</dd></div><div><dt>Rent</dt><dd>€3,750/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>22 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€14,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>58 min</dd></div><div><dt>Area</dt><dd>Hondon de las Nieves (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:100%"></i><b>10.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:24%"></i><b>2.4</b></li></ul>
+<p class="desc">Ref: 07216. Descubre Vineyard Views, una promoción única de 15 viviendas desde 205.000€ (impuestos no incluidos) para vivienda de 2 habitaciones y dos baños, con garaje y trastero en Hondón de las Nieves (Alicante), donde la arquitectura contemporánea se combina con materiales de alta gama y tecnología eficiente.
+
+Cada vivienda destaca por su comodidad, calidad de construcción y estilo actual:
+
+    2/3 dormitorios y 2 baños completos, con distribución funcional
+
+    Pavimento porcelánico de gran formato o tarima sintética tipo Parador
+
+    Cocina totalmente equipada con encimera de granito, silestone o similar, y campana extractora
+
+    Carpintería exterior de aluminio con rotura de puente t…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-hondon-de-las-nieves-alicante/hondon-de-las-nieves-el-fondo-de-les-547676294.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="55" data-price="250000" data-min="45" data-size="9.2"><details>
+<summary><img class="th" src="img/5987bb494679e47fa6a3_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">55</span><strong>€250,000</strong><span class="rank">#29</span></div>
+<div class="line">3 homes (estimate) · 9.2 % gross · 45 min</div>
+<div class="mini">Calle Antonio Gomis Vicente, 44, Carrús Este, Elch</div></div></summary>
+<div class="body"><div class="gal"><img src="img/0d928e855a28360a9ef3_0.jpg" alt="" loading="lazy"><img src="img/21c304409b1c2c4ef8e0_0.jpg" alt="" loading="lazy"><img src="img/4970aa9de739b7c19398_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€250,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>300 m²</dd></div><div><dt>Rent</dt><dd>€1,920/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>9.2 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€83,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>45 min</dd></div><div><dt>Area</dt><dd>Calle Antonio Gomis Vicente, 44, Carrús Este, Elche / Elx (Alicante)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:77%"></i><b>7.7</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:20%"></i><b>2.0</b></li><li><span>Drive</span><i style="--w:50%"></i><b>5.0</b></li></ul>
+<p class="desc">Edificio completo compuesto por: - Local comercial o garaje con una altura de 4.5 metros mas servicios, con una superficie aproximada de 100m2. - Primer piso, vivienda independiente compuesta de cocina, salon / comedor transformable en 2 habitaciones, 1 aseo, 2 habitaciones y terraza. Con una superficie aproximada de 100m2. - Segundo piso, vivienda independiente compuesta de cocina, 4 habitaciones, 1 aseo, y terraza. Con una superficie aproximada de 100m2. - Tercer piso, terraza solarium con una pequeña construcción en la que tiene posibilidad de ampliar a 2 habitaciones, y con una superficie aproximada de 100m2.</p>
+<a class="go" href="https://www.idealista.com/inmueble/111596596/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="51" data-price="140000" data-min="18" data-size="15.8"><details>
+<summary><img class="th" src="img/055fbf3213c66f1589d1_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">51</span><strong>€140,000</strong><span class="rank">#30</span></div>
+<div class="line"><b>Check:</b> 4 homes (estimate) · 15.8 % gross · 18 min</div>
+<div class="mini">La Florida (Las Torres de Cotillas)</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a46c9bd6c2762e01505d_0.jpg" alt="" loading="lazy"><img src="img/b75ada924bec433ad650_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€140,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>350 m²</dd></div><div><dt>Rent</dt><dd>€1,840/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>15.8 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€35,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>18 min</dd></div><div><dt>Area</dt><dd>La Florida (Las Torres de Cotillas) (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">La planta baja es un local comercial de 100 m² con entresuelo de unos 60 m², fue utilizado como bar. La primera planta tiene una...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-las_torres_de_cotillas_la_florida-58356607183_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="51" data-price="240000" data-min="28" data-size="27"><details>
+<summary><img class="th" src="img/7b248764168fd24f5893_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">51</span><strong>€240,000</strong><span class="rank">#31</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 27 % gross · 28 min</div>
+<div class="mini">Alto de Chinchilla (Blanca)</div></div></summary>
+<div class="body"><div class="gal"><img src="img/dfa8e11c60145e01079e_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€240,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>1714 m²</dd></div><div><dt>Rent</dt><dd>€5,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>27 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€40,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>28 min</dd></div><div><dt>Area</dt><dd>Alto de Chinchilla (Blanca) (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:90%"></i><b>9.0</b></li><li><span>Drive</span><i style="--w:84%"></i><b>8.4</b></li></ul>
+<p class="desc">No cobramos comisión de intermediación al comprador Le ofrecemos la oportunidad de adquirir un edificio hotelero de 1.714 m² situ...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-alto_de_chinchilla-68390464201_100600/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="51" data-price="253000" data-min="30" data-size="25.6"><details>
+<summary><img class="th" src="img/616178b4fd9cf5720c3b_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">51</span><strong>€253,000</strong><span class="rank">#32</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 25.6 % gross · 30 min</div>
+<div class="mini">Blanca</div></div></summary>
+<div class="body"><div class="gal"><img src="img/d820bd7bf7b8fb96032a_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€253,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>1715 m²</dd></div><div><dt>Rent</dt><dd>€5,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>25.6 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€42,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>30 min</dd></div><div><dt>Area</dt><dd>Blanca (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:86%"></i><b>8.6</b></li><li><span>Drive</span><i style="--w:80%"></i><b>8.0</b></li></ul>
+<p class="desc">Le ofrecemos la oportunidad de adquirir un edificio hotelero de 1.714 m² situado en blanca (murcia), ideal como inversión para tur...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-blanca_centro_urbano-60856206156_519586/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="51" data-price="210000" data-min="57" data-size="8.4"><details>
+<summary><img class="th" src="img/89a28c60ca8bca1b07e5_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">51</span><strong>€210,000</strong><span class="rank">#33</span></div>
+<div class="line">3 homes (estimate) · 8.4 % gross · 57 min</div>
+<div class="mini">Novelda</div></div></summary>
+<div class="body"><div class="gal"><img src="img/e3b81745e90f7501a320_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€210,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>306 m²</dd></div><div><dt>Rent</dt><dd>€1,470/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>8.4 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€70,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>57 min</dd></div><div><dt>Area</dt><dd>Novelda (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:69%"></i><b>6.9</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Drive</span><i style="--w:26%"></i><b>2.6</b></li></ul>
+<p class="desc">Haz de tu sueño una realidad !!! Siempre haz querido tener una gran casa en el pueblo, este Edificio la zona avda de reyes catól...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-novelda_centro_urbano-55924233761_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="51" data-price="1" data-min="19" data-size="28.3"><details>
+<summary><span class="th"></span><div class="sum">
+<div class="top"><span class="score b-48">51</span><strong>€1</strong><span class="rank">#34</span></div>
+<div class="line"><b>Check:</b> 3 homes · 28.3 % gross · 19 min</div>
+<div class="mini">Murcia</div></div></summary>
+<div class="body">
+<dl class="feat"><div><dt>Price</dt><dd>€1</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>?</dd></div><div><dt>Rent</dt><dd>€1,770/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>28.3 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>€75,000</dd></div><div><dt>Price per home</dt><dd>€25,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>19 min</dd></div><div><dt>Area</dt><dd>Murcia (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Buscamos edificios de viviendas que estén para reformar, también obras inacabadas en municipios de la Región de Murcia de mínimo 25.000 habitantes, interesan edificios desde 3 viviendas hasta 100.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-murcia-murcia/compra-de-edificio-a-reformar-598981402.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="49" data-price="98000" data-min="19" data-size="23.9"><details>
+<summary><img class="th" src="img/2b73c9fbbeac775a35df_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">49</span><strong>€98,000</strong><span class="rank">#35</span></div>
+<div class="line"><b>Check:</b> 3 homes (estimate) · 23.9 % gross · 19 min</div>
+<div class="mini">Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/fed93c4e5f9f4441aed1_0.jpg" alt="" loading="lazy"><img src="img/8bf52347c25147e9741d_0.jpg" alt="" loading="lazy"><img src="img/fc6a1646279985f5826d_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€98,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>272 m²</dd></div><div><dt>Rent</dt><dd>€1,950/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>23.9 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€33,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>19 min</dd></div><div><dt>Area</dt><dd>Murcia (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Ref: RI-72829-SLV. Edificio de tres plantas ubicado en Murcia, con una superficie construida aproximada de 272 m² sobre una parcela de 91 m². La planta baja está destinada a almacén, mientras que las dos plantas superiores se distribuyen como viviendas.
+
+La propiedad se encuentra en una zona bien comunicada de la ciudad, con fácil acceso a las principales vías como la A-30 y la N-301, además de disponer de conexiones mediante transporte público y cercanía a la estación Murcia del Carmen.
+
+En el entorno se localizan supermercados, centros educativos, comercios, restaurantes, entidades bancarias y centros de salud, así como importantes puntos de interés de la ciudad, entre ellos el Hospital Ge…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-murcia-murcia/murcia-capital-597327418.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/111588760/" target="_blank" rel="noopener">Same building on idealista ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-la_purisima_barriomar30010-64225447020_519586/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="49" data-price="71000" data-min="14" data-size="30.9"><details>
+<summary><img class="th" src="img/989f97fb4b49d704f0a7_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">49</span><strong>€71,000</strong><span class="rank">#36</span></div>
+<div class="line"><b>Check:</b> 3 homes (estimate) · 30.9 % gross · 14 min</div>
+<div class="mini">Avenida de Juan Carlos I, Santo Ángel, Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/f63ca2cec23f1d9d2b64_0.jpg" alt="" loading="lazy"><img src="img/12c55e9d104d9788e1d8_0.jpg" alt="" loading="lazy"><img src="img/3a5a1f154f1afb498e2b_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€71,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>256 m²</dd></div><div><dt>Rent</dt><dd>€1,830/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>30.9 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€24,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>14 min</dd></div><div><dt>Area</dt><dd>Avenida de Juan Carlos I, Santo Ángel, Murcia (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Excelente oportunidad de inversión en Murcia Se ofrece en venta un local comercial ubicado en la planta baja de un edificio residencial, con acceso independiente desde la calle. Situado en una zona consolidada de la ciudad de Murcia, este inmueble representa una excelente oportunidad tanto para emprendedores como para inversores. El local se distribuye en dos niveles: una planta baja con recepción en la entrada y una planta semisótano. Actualmente está acondicionado como gimnasio, lo que permite su uso inmediato o su adaptación a otros tipos de negocio según las necesidades del comprador. La accesibilidad es un factor clave para el éxito de cualquier actividad comercial. Este local cuenta co…</p>
+<a class="go" href="https://www.idealista.com/inmueble/109224977/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="48" data-price="239000" data-min="47" data-size="27.1"><details>
+<summary><img class="th" src="img/c21dd3bea4ddea7c8629_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">48</span><strong>€239,000</strong><span class="rank">#37</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 27.1 % gross · 47 min</div>
+<div class="mini">Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/9da3b2b410b8ecfa34d9_0.jpg" alt="" loading="lazy"><img src="img/bab581adf0dcc352ae3b_0.jpg" alt="" loading="lazy"><img src="img/8c8d0e7c81647afdcfd9_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€239,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>20000 m²</dd></div><div><dt>Rent</dt><dd>€5,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>27.1 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€40,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:90%"></i><b>9.0</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: 005546. Se vende nave con terreno en Cartagena, situado en la zona de carretera de la guía a la Aljorra. Con una superficie total de 20,000 m² y una superficie útil de 250 m², esta nave ofrece un espacio amplio y acogedor. 
+Además la finca dispone de una pista de tenis  y la totalidad del recinto esta vallada.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-570917334.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="47" data-price="249000" data-min="47" data-size="24.6"><details>
+<summary><img class="th" src="img/c2dd92107d715756bc50_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">47</span><strong>€249,000</strong><span class="rank">#38</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 24.6 % gross · 47 min</div>
+<div class="mini">Calle Juan Carlos I s/n, Hondón de los Frailes</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a1a33146fce34a5607e4_0.jpg" alt="" loading="lazy"><img src="img/63798cbd7f312d0a7a89_0.jpg" alt="" loading="lazy"><img src="img/df312d9eda0d268b21b5_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€249,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>800 m²</dd></div><div><dt>Rent</dt><dd>€5,100/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>24.6 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€42,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Calle Juan Carlos I s/n, Hondón de los Frailes (Alicante)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:86%"></i><b>8.6</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Esta descripción ha sido traducida automáticamente y puede que no sea muy precisa. Ver descripción en el idioma original</p>
+<a class="go" href="https://www.idealista.com/inmueble/112271235/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="47" data-price="28000" data-min="49" data-size="154.3"><details>
+<summary><img class="th" src="img/3ae3b2d637fb0068d54d_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">47</span><strong>€28,000</strong><span class="rank">#39</span></div>
+<div class="line"><b>Check:</b> 5 homes (estimate) · 154.3 % gross · 49 min</div>
+<div class="mini">San Pedro del Pinatar</div></div></summary>
+<div class="body"><div class="gal"><img src="img/4f4f192024581055b2d5_0.jpg" alt="" loading="lazy"><img src="img/2a160ab99d4730a7dd1b_0.jpg" alt="" loading="lazy"><img src="img/e1052ab9172547d55983_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€28,000</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>500 m²</dd></div><div><dt>Rent</dt><dd>€3,600/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>154.3 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€6,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>49 min</dd></div><div><dt>Area</dt><dd>San Pedro del Pinatar (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:42%"></i><b>4.2</b></li></ul>
+<p class="desc">QUIERES INVERTIR EN HOTELES 
+QUIERES COMPRAR TU JUBILACIÓN
+COMPRAMOS Y VENDEMOS TODO TIPO DE INMUEBLES. 
+SI TE VAS A JUBILAR Y QUIERES DEJAR DE TRABAJAR Y VIVIR DE LAS RENTAS LLAMANOS.
+ EN INMOBILIARIA ROMA TE ASESORAMOS DE TODO.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-san-pedro-del-pinatar-murcia/quieres-vender-o-comprar-500139316.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="47" data-price="220000" data-min="19" data-size="7.6"><details>
+<summary><img class="th" src="img/2452295f3a3b9bb04d25_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">47</span><strong>€220,000</strong><span class="rank">#40</span></div>
+<div class="line">3 homes (estimate) · 7.6 % gross · 19 min</div>
+<div class="mini">Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/8baa5cadffb3547a4965_0.jpg" alt="" loading="lazy"><img src="img/e743baf1164ed88a6782_0.jpg" alt="" loading="lazy"><img src="img/c0ea034c6d81983aadf4_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€220,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>280 m²</dd></div><div><dt>Rent</dt><dd>€2,010/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>7.6 %</dd></div><div><dt>Renovation estimate</dt><dd>€98,000</dd></div><div><dt>Price per home</dt><dd>€106,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>19 min</dd></div><div><dt>Area</dt><dd>Murcia (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:59%"></i><b>5.9</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:0%"></i><b>0.0</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Ref: EDI_2445. OC REAL ESTATE comercializa este edificio a la venta en La Alberca (Murcia) situado cerca de la C/ Mayor y del Mercado de Abastos. 
+
+Tiene 280 metros construidos en dos plantas, la parte de arriba corresponde a vivienda y la zona a pie de calle está destinada a garaje y almacén. El inmueble se encuentra de origen y esta para una reforma integral.
+
+Las fotos han sido tratadas bajo la técnica del Home Staging Virtual. 
+
+No desaproveches esta oportunidad, ven a visitarla y realiza tu oferta. Estaremos encantados de analizarla contigo y asesorarte en todo el proceso.
+
+En caso de necesitar hipoteca, te ayudamos con la financiación.
+
+Gastos de compra-venta, impuestos y hon…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-murcia-murcia/murcia-capital-617457649.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-murcia_capital-68414858634_106100/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="47" data-price="115000" data-min="26" data-size="23.5"><details>
+<summary><img class="th" src="img/e01b16f233a52f5eb439_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">47</span><strong>€115,000</strong><span class="rank">#41</span></div>
+<div class="line"><b>Check:</b> 3 homes (estimate) · 23.5 % gross · 26 min</div>
+<div class="mini">Orihuela Ciudad, Orihuela</div></div></summary>
+<div class="body"><div class="gal"><img src="img/42cd467afb6e00dd2946_0.jpg" alt="" loading="lazy"><img src="img/e147152a5fd38ee99d88_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€115,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>330 m²</dd></div><div><dt>Rent</dt><dd>€2,250/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>23.5 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€38,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>26 min</dd></div><div><dt>Area</dt><dd>Orihuela Ciudad, Orihuela (Alicante)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:94%"></i><b>9.4</b></li><li><span>Drive</span><i style="--w:88%"></i><b>8.8</b></li></ul>
+<p class="desc">¡Oportunidad única en el corazón de Orihuela! Este encantador edificio de dos alturas, construido entre 1920 y 1930, ofrece un total de 330 m² construidos que esperan ser transformados en un hogar acogedor o en un proyecto comercial. Con dos locales comerciales en la planta baja, la versatilidad de este inmueble es inigualable. Las viviendas, ubicadas en la primera y segunda planta, brindan la posibilidad de crear espacios personalizados. Además, el desván o buhardilla añade un extra de potencial, ideal para almacenamiento o una futura ampliación. La escalera comunitaria aporta un toque de elegancia y conexión entre las plantas. Sin inquilinos y listo para una rehabilitación, reforma o inclu…</p>
+<a class="go" href="https://www.idealista.com/inmueble/95518427/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="47" data-price="128000" data-min="10" data-size="18.8"><details>
+<summary><img class="th" src="img/afbe87c94757f6b9b77c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">47</span><strong>€128,000</strong><span class="rank">#42</span></div>
+<div class="line"><b>Check:</b> 3 homes (estimate) · 18.8 % gross · 10 min</div>
+<div class="mini">El Esparragal (Distrito Pedanías Norte. Murcia Cap</div></div></summary>
+<div class="body"><div class="gal"><img src="img/eca4b57eabbce27b6929_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€128,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>280 m²</dd></div><div><dt>Rent</dt><dd>€2,010/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>18.8 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€43,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>10 min</dd></div><div><dt>Area</dt><dd>El Esparragal (Distrito Pedanías Norte. Murcia Capital) (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:84%"></i><b>8.4</b></li><li><span>Drive</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">En sus alrededores encontramos supermercados. A 20 minutos caminando encontramos la escuela de educación infantil municipal arco i...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-pedanias_norte_el_esparragal30160-54179296455_510842/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="220000" data-min="26" data-size="15.3"><details>
+<summary><img class="th" src="img/96833d3b15c1019950ad_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€220,000</strong><span class="rank">#43</span></div>
+<div class="line"><b>Check:</b> 4 homes (estimate) · 15.3 % gross · 26 min</div>
+<div class="mini">Algezares, Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/5b661aa7b1b95654fc9b_0.jpg" alt="" loading="lazy"><img src="img/8f5c23246c999e841812_0.jpg" alt="" loading="lazy"><img src="img/4ee624dee101e54077a0_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€220,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>387 m²</dd></div><div><dt>Rent</dt><dd>€2,800/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>15.3 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€55,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>26 min</dd></div><div><dt>Area</dt><dd>Algezares, Murcia (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:61%"></i><b>6.1</b></li><li><span>Drive</span><i style="--w:88%"></i><b>8.8</b></li></ul>
+<p class="desc">Céntrico Edificio de tres plantas. Primera planta, bajo comercial de 125 m2 con almacén y cochera. Planta primera y segunda de 131 m2 cada una, destinadas a viviendas con superficie interior diáfana. Identificación del Anunciante: ALEGRANDO, S. L. , CIF: B44989150, Av. Juan Carlos I, nº 5, Bajo, 30151 Santo Angel (Murcia). NOTA INFORMATIVA CONFORME AL ART. 20 TRLGDCU: El precio de venta publicado no constituye una oferta vinculante y no incluye los gastos e impuestos derivados de la compraventa. * Impuestos: La Compra está sujeta a ITP (el 7,75€ s/ precio de compra, o de entre el 3% y el 5% si es Bonificado a jóvenes según condiciones y del 3% a familias numerosas o personas con discapacidad…</p>
+<a class="go" href="https://www.idealista.com/inmueble/111602532/" target="_blank" rel="noopener">Open the listing on idealista ↗</a><a class="go" href="https://www.idealista.com/inmueble/107738240/" target="_blank" rel="noopener">Same building on idealista ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="210000" data-min="60" data-size="23.7"><details>
+<summary><img class="th" src="img/f738e81cbb4bca907b57_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€210,000</strong><span class="rank">#44</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 23.7 % gross · 60 min</div>
+<div class="mini">Ronda Este, 1, Cehegin</div></div></summary>
+<div class="body"><div class="gal"><img src="img/90e148410fd266f324bf_0.jpg" alt="" loading="lazy"><img src="img/e416898cbd5c0349193d_0.jpg" alt="" loading="lazy"><img src="img/2ff42daf3dffdb9f3c28_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€210,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>800 m²</dd></div><div><dt>Rent</dt><dd>€4,140/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>23.7 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€35,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>60 min</dd></div><div><dt>Area</dt><dd>Ronda Este, 1, Cehegin (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:20%"></i><b>2.0</b></li></ul>
+<p class="desc">Precio negociable tras concertar visita.</p>
+<a class="go" href="https://www.idealista.com/inmueble/37488472/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="300000" data-min="51" data-size="7.9"><details>
+<summary><img class="th" src="img/a9401cb7f9d71dc87988_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€300,000</strong><span class="rank">#45</span></div>
+<div class="line">3 homes (estimate) · 7.9 % gross · 51 min</div>
+<div class="mini">Calle San Vicente, Casco Antiguo, Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/964ddac36ccaca2bb16c_0.jpg" alt="" loading="lazy"><img src="img/6b88dfac7a45f085de64_0.jpg" alt="" loading="lazy"><img src="img/b9d2478becae0c47910f_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€300,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>290 m²</dd></div><div><dt>Rent</dt><dd>€1,980/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>7.9 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€100,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>51 min</dd></div><div><dt>Area</dt><dd>Calle San Vicente, Casco Antiguo, Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:64%"></i><b>6.4</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:0%"></i><b>0.0</b></li><li><span>Drive</span><i style="--w:38%"></i><b>3.8</b></li></ul>
+<p class="desc">EDIFICIO CÉNTRICO A ESCASOS METROS DEL PARQUE DE ARTILLERÍA Excelente oportunidad de inversión en pleno centro de la ciudad. Edificio con fachada a dos calles y una superficie construida aproximada de 290 m², distribuido en varias plantas con múltiples posibilidades de uso. La propiedad se compone de: Local comercial en planta baja de aproximadamente 77 m². Primera planta acondicionada actualmente como almacén, con unos 82 m² aprox. Segunda planta destinada a vivienda, con una superficie aproximada de 82 m². Ático acondicionado como vivienda de unos 49 m² aprox. , con fantástica terraza privada de aproximadamente 30 m². Ideal tanto para inversión como para combinar actividad comercial y resi…</p>
+<a class="go" href="https://www.idealista.com/inmueble/111523613/" target="_blank" rel="noopener">Open the listing on idealista ↗</a><a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-613700307.htm" target="_blank" rel="noopener">Same building on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/110191012/" target="_blank" rel="noopener">Same building on idealista ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-nucleo_urbano_casco_antiguo30201-67576294768_101800/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="200000" data-min="45" data-size="8.3"><details>
+<summary><img class="th" src="img/8dde4dbd2f643c145147_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€200,000</strong><span class="rank">#46</span></div>
+<div class="line">3 homes (estimate) · 8.3 % gross · 45 min</div>
+<div class="mini">Elche</div></div></summary>
+<div class="body"><div class="gal"><img src="img/cc25107e5a3278d09fbd_0.jpg" alt="" loading="lazy"><img src="img/eea4fe683bf7faaade25_0.jpg" alt="" loading="lazy"><img src="img/3bb805645d249a0108e3_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€200,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>270 m²</dd></div><div><dt>Rent</dt><dd>€2,040/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>8.3 %</dd></div><div><dt>Renovation estimate</dt><dd>€95,000</dd></div><div><dt>Price per home</dt><dd>€98,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>45 min</dd></div><div><dt>Area</dt><dd>Elche (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:2%"></i><b>0.2</b></li><li><span>Drive</span><i style="--w:50%"></i><b>5.0</b></li></ul>
+<p class="desc">Ref: 162 EDIFICIO DE 2 PLANTAS EN LA HOYA. EN VENTA, edificio en La Hoya, 270 m2 en 2 plantas, planta baja de 135 m2 con 3 habitaciones, 1 baño y 1 aseo, salón cocina y patio...
+Planta superior con entrada independiente, 135 m2 de espacio, para reformar...</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-elche-alicante/elche-elx-507097273.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="65000" data-min="59" data-size="99.7"><details>
+<summary><img class="th" src="img/6459cfa0460335711f82_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€65,000</strong><span class="rank">#47</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 99.7 % gross · 59 min</div>
+<div class="mini">Novelda</div></div></summary>
+<div class="body"><div class="gal"><img src="img/710c794e0432d30fb18a_0.jpg" alt="" loading="lazy"><img src="img/436daa1e90b5656a31b8_0.jpg" alt="" loading="lazy"><img src="img/3758622ee81129509f57_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€65,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>6928 m²</dd></div><div><dt>Rent</dt><dd>€5,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>99.7 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€11,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>59 min</dd></div><div><dt>Area</dt><dd>Novelda (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:22%"></i><b>2.2</b></li></ul>
+<p class="desc">Ref: 05842. Descubre esta impresionante casita de aperos ubicada en el corazón agrícola de Novelda. 🌾 
+Este terreno ofrece más de 6,000 metros cuadrados distribuidos en tres parcelas correlativas completamente valladas, proporcionando la máxima seguridad y privacidad para tus proyectos agrícolas o recreativos. 🏡 
+Además, cuenta con una construcción que puede ser utilizada como almacén o espacio funcional para herramientas y maquinaria. 🚜 También dispone del servicio esencial de agua de riego 💧, asegurando un suministro constante para mantener tu cultivo siempre verde y saludable. Esta propiedad es ideal tanto para agricultores experimentados como para quienes buscan iniciar su propia ave…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-novelda-alicante/novelda-624718529.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="160000" data-min="60" data-size="23"><details>
+<summary><img class="th" src="img/93751611df5f540dcaa8_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€160,000</strong><span class="rank">#48</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 23 % gross · 60 min</div>
+<div class="mini">Casa Los Molinos (Monòver - Monóvar)</div></div></summary>
+<div class="body"><div class="gal"><img src="img/4c6cfc40c61dbd225a00_0.jpg" alt="" loading="lazy"><img src="img/3823121ca69ecc7eb42b_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€160,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>586 m²</dd></div><div><dt>Rent</dt><dd>€3,060/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>23 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€27,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>60 min</dd></div><div><dt>Area</dt><dd>Casa Los Molinos (Monòver - Monóvar) (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:20%"></i><b>2.0</b></li></ul>
+<p class="desc">Descubre esta increíble finca ubicada en la partida el manya de monovar, ¡Una oportunidad única que no querrás dejar pasar!  con...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-casa_los_molinos-65087005861_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="202899" data-min="47" data-size="20.1"><details>
+<summary><img class="th" src="img/96cb405e2a3f5426072b_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€202,899</strong><span class="rank">#49</span></div>
+<div class="line"><b>Check:</b> 5 homes (estimate) · 20.1 % gross · 47 min</div>
+<div class="mini">Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/2f3b7d3879d304550561_0.jpg" alt="" loading="lazy"><img src="img/c738adb8934c290d509f_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€202,899</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>499 m²</dd></div><div><dt>Rent</dt><dd>€3,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>20.1 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€41,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:88%"></i><b>8.8</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: N2PL-MURCIA-0297. Oportunidad de inversion: lo que se ofrece no es la transmision directa de los inmuebles, sino la cesion de la posicion acreedora (prestamo hipotecario impagado) que agrupa 2 conjunto comercial en Cartagena.
+
+Superficie total aproximada 499 m2. Valor de referencia 202.899 EUR, suma de las tasaciones de los elementos; es un valor estimativo y no un precio cerrado. Este activo se anuncia tambien bajo otra tipologia; se trata de la MISMA operacion, no de dos lotes distintos.
+
+Operacion dirigida a inversor, exclusivamente al contado. Para ampliar informacion y documentacion registral, contacte con nosotros.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-610377065.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="46" data-price="45000" data-min="59" data-size="144"><details>
+<summary><img class="th" src="img/c274ce6aa42e6a38b833_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">46</span><strong>€45,000</strong><span class="rank">#50</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 144 % gross · 59 min</div>
+<div class="mini">Novelda</div></div></summary>
+<div class="body"><div class="gal"><img src="img/1410506d8e46df656921_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€45,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>8244 m²</dd></div><div><dt>Rent</dt><dd>€5,400/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>144 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€8,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>59 min</dd></div><div><dt>Area</dt><dd>Novelda (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:22%"></i><b>2.2</b></li></ul>
+<p class="desc">Ref: 06378. Os presentamos este terrenos en novelda de 9.130 m2.
+
+Camino asfaltado hasta la finca, agua de riego y licencia para construir un almacen de 30 m2.
+
+No esperés más y llamanos para más información.
+
+
+We present this land in Novelda with 9,130 m2.
+
+Asphalted road up to the property, irrigation water, and a license to build a 30 m2 storage building.
+
+Don’t wait any longer and call us for more information.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-novelda-alicante/novelda-532115245.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="45" data-price="285000" data-min="52" data-size="22.5"><details>
+<summary><img class="th" src="img/9043d5a1fb2ee3ef69d7_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">45</span><strong>€285,000</strong><span class="rank">#51</span></div>
+<div class="line"><b>Check:</b> 6 homes (estimate) · 22.5 % gross · 52 min</div>
+<div class="mini">Calle Evarist Manero Molla, 1, Relleu</div></div></summary>
+<div class="body"><div class="gal"><img src="img/9a3b508bdb675549e995_0.jpg" alt="" loading="lazy"><img src="img/aba1c3f9e40a3899e12d_0.jpg" alt="" loading="lazy"><img src="img/371daa4ae14fae163c1d_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€285,000</dd></div><div><dt>Homes</dt><dd>6 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>834 m²</dd></div><div><dt>Rent</dt><dd>€5,340/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>22.5 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€48,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>52 min</dd></div><div><dt>Area</dt><dd>Calle Evarist Manero Molla, 1, Relleu (Alicante)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:74%"></i><b>7.4</b></li><li><span>Drive</span><i style="--w:36%"></i><b>3.6</b></li></ul>
+<p class="desc">Entrada del municipio de Relleu Calle Evaristo Manero 1. Local comercial (antiguo cine del pueblo) con gran superficie en suelo urbano. Edificio de 250m2 por planta (planta baja y primero) con posibilidad por altura de más plantas, y terraza cubierta semicircular de 250m2 más. Con posibilidad de uso comercial, industrial, residencial, hostelero, garajes, etc. Con buena calidad estructural aunque requiere renovación completa. Ubicación excepcional en el municipio.</p>
+<a class="go" href="https://www.idealista.com/inmueble/100600509/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="45" data-price="180000" data-min="55" data-size="15.7"><details>
+<summary><img class="th" src="img/aa3973555c4893f46639_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">45</span><strong>€180,000</strong><span class="rank">#52</span></div>
+<div class="line"><b>Check:</b> 5 homes (estimate) · 15.7 % gross · 55 min</div>
+<div class="mini">La Unión</div></div></summary>
+<div class="body"><div class="gal"><img src="img/b310bc7d756f866c9a32_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€180,000</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>455 m²</dd></div><div><dt>Rent</dt><dd>€2,350/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>15.7 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€36,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>55 min</dd></div><div><dt>Area</dt><dd>La Unión (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:98%"></i><b>9.8</b></li><li><span>Drive</span><i style="--w:30%"></i><b>3.0</b></li></ul>
+<p class="desc">Hubo un tiempo en el que esta fachada miraba con orgullo el corazón palpitante de la unión. Justo enfrente de la actual comisarí...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-la_union_centro_urbano-53408708920_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="44" data-price="125900" data-min="37" data-size="18"><details>
+<summary><img class="th" src="img/ab2a17c7d71f376bb125_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">44</span><strong>€125,900</strong><span class="rank">#53</span></div>
+<div class="line"><b>Check:</b> 3 homes (estimate) · 18 % gross · 37 min</div>
+<div class="mini">Orihuela</div></div></summary>
+<div class="body"><div class="gal"><img src="img/c47c304ca236c7e908ba_0.jpg" alt="" loading="lazy"><img src="img/66a57da8e21303e32727_0.jpg" alt="" loading="lazy"><img src="img/a05e9152b4407f71a110_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€125,900</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>280 m²</dd></div><div><dt>Rent</dt><dd>€1,890/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>18 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€42,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>37 min</dd></div><div><dt>Area</dt><dd>Orihuela (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:86%"></i><b>8.6</b></li><li><span>Drive</span><i style="--w:66%"></i><b>6.6</b></li></ul>
+<p class="desc">Ref: 5558885. Casa en Orihuela zona Zona Centro, 280.00 m. de superficie, 60 m2 de terraza, 5 habitaciones dobles, 3 baños, cocina sólo muebles, carpinteria interior de macizas, orientación sureste, gres, carpintería exterior de madera.
+ Extras: acceso pmr, agua, armarios empotrados, balcón, caja fuerte, calefacción, chimenea, descalcificador, despensa, esquina, galería, hab. juegos, lavandería, línea telefónica, luminoso, luz, mirador, patio, puerta blindada, solárium, techos altos, terraza, vivienda adaptada, autobuses, árboles, céntrico, centros comerciales, centros médicos, cerca de universidad, colegios, costa, hospitales, parques, supermercados, tren, vistas despejadas, zona de paso, z…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-orihuela-alicante/orihuela-538326944.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="43" data-price="260000" data-min="49" data-size="15.2"><details>
+<summary><img class="th" src="img/5c34ac60e6ad2352d321_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">43</span><strong>€260,000</strong><span class="rank">#54</span></div>
+<div class="line"><b>Check:</b> 5 homes (estimate) · 15.2 % gross · 49 min</div>
+<div class="mini">San Pedro del Pinatar</div></div></summary>
+<div class="body"><div class="gal"><img src="img/d1cab0a9885715e10bdd_0.jpg" alt="" loading="lazy"><img src="img/0129258ca0d2a5317bdf_0.jpg" alt="" loading="lazy"><img src="img/fcf0af59978ca85cb974_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€260,000</dd></div><div><dt>Homes</dt><dd>5 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>460 m²</dd></div><div><dt>Rent</dt><dd>€3,300/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>15.2 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€52,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>49 min</dd></div><div><dt>Area</dt><dd>San Pedro del Pinatar (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:43%"></i><b>4.3</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:66%"></i><b>6.6</b></li><li><span>Drive</span><i style="--w:42%"></i><b>4.2</b></li></ul>
+<p class="desc">Ref: AKR1399. Un edificio de reventa único en San Pedro del Pinatar, en la provincia de Murcia, en la zona de San Pedro del Pinatar, con 460 m² construidos y un excelente margen para desarrollo residencial, comercial o de uso mixto. Situado en planta baja y cerca del centro del pueblo, este inmueble destaca por su distribución flexible, espacio de garaje y solárium en la azotea.
+
+Edificio e instalaciones
+
+460 m² construidos
+
+6 dormitorios
+
+3 baños
+
+Espacio comercial/garaje en planta baja
+
+Terraza
+
+Terraza cubierta
+
+Balcón
+
+Solárium
+
+Chimenea
+
+Aparcamiento
+
+Garaje
+
+Certificación energética: consumo X, emisiones X
+
+Ubicación
+
+Situado en el centro de San Pedro del Pinatar, en la provincia de Mu…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-san-pedro-del-pinatar-murcia/san-pedro-del-pinatar-620519736.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/111922876/" target="_blank" rel="noopener">Same building on idealista ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-san_pedro_del_pinatar-67565548138_106100/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="43" data-price="140000" data-min="60" data-size="17.8"><details>
+<summary><img class="th" src="img/4e6a8d2e32a3b9bf2e6c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">43</span><strong>€140,000</strong><span class="rank">#55</span></div>
+<div class="line"><b>Check:</b> 4 homes (estimate) · 17.8 % gross · 60 min</div>
+<div class="mini">Cehegín</div></div></summary>
+<div class="body"><div class="gal"><img src="img/009771cca68ee14d7fac_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€140,000</dd></div><div><dt>Homes</dt><dd>4 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>400 m²</dd></div><div><dt>Rent</dt><dd>€2,080/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>17.8 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€35,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>60 min</dd></div><div><dt>Area</dt><dd>Cehegín (Murcia)</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:35%"></i><b>3.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Drive</span><i style="--w:20%"></i><b>2.0</b></li></ul>
+<p class="desc">Afs casas y fincas pone a la venta un edificio completo en cehegín (zona del convento). La fachada pr...</p>
+<a class="go" href="https://www.pisos.com/comprar/edificio-cehegin_centro_urbano-65895853573_103200/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="42" data-price="215000" data-min="47" data-size="7.7"><details>
+<summary><img class="th" src="img/1c933d1c961e3ffcfb6c_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">42</span><strong>€215,000</strong><span class="rank">#56</span></div>
+<div class="line">3 homes (estimate) · 7.7 % gross · 47 min</div>
+<div class="mini">Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/ae30e1175e1553fbcba6_0.jpg" alt="" loading="lazy"><img src="img/c08bd6a9b7a205f9b424_0.jpg" alt="" loading="lazy"><img src="img/bb9173210e2a7ecb7b27_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€215,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>300 m²</dd></div><div><dt>Rent</dt><dd>€2,040/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>7.7 %</dd></div><div><dt>Renovation estimate</dt><dd>€105,000</dd></div><div><dt>Price per home</dt><dd>€107,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:61%"></i><b>6.1</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:0%"></i><b>0.0</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Ref: 0011. Oportunidad de compra de Edificio en la Calle San Fernando Nº 15 para rehabilitar por completo y con una alta rentabilidad para inversores. Consta de 3 alturas y 2 locales comerciales con entresuelo.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-cartagena-murcia/cartagena-481073646.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="41" data-price="269000" data-min="53" data-size="6"><details>
+<summary><img class="th" src="img/4d2acf04674d531e981f_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">41</span><strong>€269,000</strong><span class="rank">#57</span></div>
+<div class="line">3 homes · 6 % gross · 53 min</div>
+<div class="mini">Calle Colón, 48, La Coca - La Nía - Vistahermosa,  · rented</div></div></summary>
+<div class="body"><div class="gal"><img src="img/f30544dfd8f12e967168_0.jpg" alt="" loading="lazy"><img src="img/873abc5281c884c426e7_0.jpg" alt="" loading="lazy"><img src="img/b368a0a9f0cc751fd482_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€269,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>261 m²</dd></div><div><dt>Rent</dt><dd>€1,350/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>6 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€90,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Yes, says so in the ad</dd></div><div><dt>Drive to Murcia</dt><dd>53 min</dd></div><div><dt>Area</dt><dd>Calle Colón, 48, La Coca - La Nía - Vistahermosa, Aspe (Alicante)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:12%"></i><b>1.2</b></li><li><span>Drive</span><i style="--w:34%"></i><b>3.4</b></li></ul>
+<p class="desc">¡Abstenerse inmobiliarias! Edificio con dúplex y local comercial en rentabilidad en Aspe Edificio de tres plantas que combina un local comercial en planta baja con una amplia vivienda tipo dúplex en las plantas superiores. Una opción interesante para quien busca una propiedad que genera ingresos actualmente y cuenta, además, con una vivienda espaciosa. El local comercial se encuentra alquilado y en funcionamiento. El dúplex dispone de un amplio salón-comedor, cocina integrada y tres dormitorios. Uno de ellos cuenta con baño en suite y vestidor. La vivienda tiene tres baños en total y una habitación destinada a lavandería y zona de lavado. En la parte superior se encuentra una terraza con vis…</p>
+<a class="go" href="https://www.idealista.com/inmueble/113107565/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="40" data-price="150000" data-min="52" data-size="16.6"><details>
+<summary><img class="th" src="img/2987efe2d5057a7880b4_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">40</span><strong>€150,000</strong><span class="rank">#58</span></div>
+<div class="line"><b>Check:</b> 3 homes (estimate) · 16.6 % gross · 52 min</div>
+<div class="mini">Rojales</div></div></summary>
+<div class="body"><div class="gal"><img src="img/900203c24cae9b2eac43_0.jpg" alt="" loading="lazy"><img src="img/b38bb1fcd951ae277213_0.jpg" alt="" loading="lazy"><img src="img/12136a545cde3453794f_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€150,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>286 m²</dd></div><div><dt>Rent</dt><dd>€2,070/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>16.6 % (too good to be true: check price and homes)</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€50,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>52 min</dd></div><div><dt>Area</dt><dd>Rojales (Alicante)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Drive</span><i style="--w:36%"></i><b>3.6</b></li></ul>
+<p class="desc">Ref: 1954. Finca 1
+Dirección: Miguel Ortega, 16
+Municipio: Heredades, Rojales
+Referencia catastral: 6383506XH9168S0001PW
+Superficie: 158m2
+Precio publicación: 150.000€
+Finca 2
+Dirección: Miguel Ortega, 14
+Municipio: Heredades, Rojales
+Referencia catastral: 6383505XH9168S0001QW
+Superficie: 131m2
+Precio publicación: 150.000€
+En la de Miguel Ortega 14, esta en proceso de construcción en: PLANTA BAJA : Recepción, cocina, comedorBarbacoa,baño&amp;nbsp; y en la PLANTA ALTA :habitación, baño y vestidor</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-rojales-alicante/rojales-508885941.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="37" data-price="300000" data-min="46" data-size="5.4"><details>
+<summary><img class="th" src="img/54b2583c02af90a03f16_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">37</span><strong>€300,000</strong><span class="rank">#59</span></div>
+<div class="line">3 homes · 5.4 % gross · 46 min</div>
+<div class="mini">Torre Pacheco</div></div></summary>
+<div class="body"><div class="gal"><img src="img/b20201fc21475795a09e_0.jpg" alt="" loading="lazy"><img src="img/f23251e743651df153ca_0.jpg" alt="" loading="lazy"><img src="img/646b917d0f7e7744c174_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€300,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>260 m²</dd></div><div><dt>Rent</dt><dd>€1,350/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>5.4 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€100,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>46 min</dd></div><div><dt>Area</dt><dd>Torre Pacheco (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:25%"></i><b>2.5</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:0%"></i><b>0.0</b></li><li><span>Drive</span><i style="--w:48%"></i><b>4.8</b></li></ul>
+<p class="desc">Ref: 5329. Son 3 casas mas un local comercial con buena orientación sur que en su día fue restaurante reconvertible en vivienda planta baja también.
+1 planta baja con 3 habitaciones 1 baño comedor cocina patio interior para entrar a vivir. 
+2 pisos planta alta uno con 4 habitaciones y otro de 3 habitaciones comedor cocina baño y solárium.
+alta rentabilidad desde el principio si alquilas los 3 pisos te aseguro mínimo 1500 euros al mes 
+hacemos seguro de impago que te aseguras que los inquilinos sean solventes y el bajo arreglarlo poco a poco y montar cafetería porque  en su día fue restaurante tiene salida de humos. alta rentabilidad. Cerca de todos los servicios en el centro del pueblo z…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-torre-pacheco-murcia/torre-pacheco-535509534.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="36" data-price="260000" data-min="49" data-size="6.7"><details>
+<summary><img class="th" src="img/50ead9e82f6adf3b8997_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">36</span><strong>€260,000</strong><span class="rank">#60</span></div>
+<div class="line">3 homes (estimate) · 6.7 % gross · 49 min</div>
+<div class="mini">San Pedro del Pinatar</div></div></summary>
+<div class="body"><div class="gal"><img src="img/8af7375e11334ea9f6ee_0.jpg" alt="" loading="lazy"><img src="img/c2aa46391a5a8b8fac09_0.jpg" alt="" loading="lazy"><img src="img/423a505ed9e716107f08_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€260,000</dd></div><div><dt>Homes</dt><dd>3 homes estimated from the size</dd></div><div><dt>Built area</dt><dd>280 m²</dd></div><div><dt>Rent</dt><dd>€2,010/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>6.7 %</dd></div><div><dt>Renovation estimate</dt><dd>€98,000</dd></div><div><dt>Price per home</dt><dd>€119,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Needs renovation</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>49 min</dd></div><div><dt>Area</dt><dd>San Pedro del Pinatar (Murcia)</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:46%"></i><b>4.6</b></li><li><span>Homes</span><i style="--w:25%"></i><b>2.5</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:35%"></i><b>3.5</b></li><li><span>Price per home</span><i style="--w:0%"></i><b>0.0</b></li><li><span>Drive</span><i style="--w:42%"></i><b>4.2</b></li></ul>
+<p class="desc">Ref: 706-2973. Edificio en SAN PEDRO DEL PINATAR, con 280 m² construidos, 2 aseos, buen estado, exterior. ¡GRAN OPORTUNIDAD PARA INVERSORES EN EL CENTRO DE SAN PEDRO DEL PINATAR! 
+
+ EDIFICIO CON MÚLTIPLES POSIBILIDADES DE RENTABILIDAD Y REVALORIZACIÓN
+
+ Ubicación TOP: pleno centro de San Pedro del Pinatar, junto a la iglesia y rodeado de todos los servicios.
+
+Se vende edificio de 504 m², con salida a dos calles, ideal para inversores, promotores y empresarios que buscan un inmueble con potencial para desarrollar un proyecto a medida en una ubicación privilegiada.
+
+ ¿QUÉ HACE ESPECIAL A ESTE EDIFICIO?
+
+ PLANTA BAJA  LOCAL COMERCIAL DE 163 m²
+
+ Aseo y salida de humos.
+ Ideal para actividad com…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-edificios-en-san-pedro-del-pinatar-murcia/san-pedro-del-pinatar-621867611.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a><a class="go" href="https://www.idealista.com/inmueble/112935626/" target="_blank" rel="noopener">Same building on idealista ↗</a><a class="go" href="https://www.pisos.com/comprar/edificio-san_pedro_del_pinatar_nucleo-68417983152_103800/" target="_blank" rel="noopener">Same building on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="29" data-price="240000" data-min="47" data-size="3.8"><details>
+<summary><img class="th" src="img/b4a57d09260dfdb91915_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-0">29</span><strong>€240,000</strong><span class="rank">#61</span></div>
+<div class="line">3 homes · 3.8 % gross · 47 min</div>
+<div class="mini">Canales, 27, Peral-La Vereda, Cartagena</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a0b8932eb056f94310f1_0.jpg" alt="" loading="lazy"><img src="img/f7b6183f45fc71a9d3e6_0.jpg" alt="" loading="lazy"><img src="img/56cd0cd7619202316ad8_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€240,000</dd></div><div><dt>Homes</dt><dd>3 homes in the ad</dd></div><div><dt>Built area</dt><dd>45 m²</dd></div><div><dt>Rent</dt><dd>€750/month (estimate)</dd></div><div><dt>Gross yield</dt><dd>3.8 %</dd></div><div><dt>Renovation estimate</dt><dd>none</dd></div><div><dt>Price per home</dt><dd>€80,000</dd></div><div><dt>Deed</dt><dd>Not stated: ask for the nota simple</dd></div><div><dt>Condition</dt><dd>Normal</dd></div><div><dt>Already rented</dt><dd>Not stated</dd></div><div><dt>Drive to Murcia</dt><dd>47 min</dd></div><div><dt>Area</dt><dd>Canales, 27, Peral-La Vereda, Cartagena (Murcia)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Gross yield</span><i style="--w:0%"></i><b>0.0</b></li><li><span>Homes</span><i style="--w:50%"></i><b>5.0</b></li><li><span>One deed</span><i style="--w:50%"></i><b>5.0</b></li><li><span>Condition</span><i style="--w:70%"></i><b>7.0</b></li><li><span>Price per home</span><i style="--w:23%"></i><b>2.3</b></li><li><span>Drive</span><i style="--w:46%"></i><b>4.6</b></li></ul>
+<p class="desc">Edificio en el casco antiguo de Cartagena, perfecto para hacer 3 estudios y un bajo comercial. No tiene ascensor, pero si hueco para hacerlo en caso de que lo quieras. La zona es muy buena y es peatonal a 1 minuto andando de la calle principal de Cartagena, calle del Carmen. Un edificio al que se le puede sacar mucho partido, tanto de venta como de alquiler. Ya que la zona invita a vivir ahí.</p>
+<a class="go" href="https://www.idealista.com/inmueble/105318243/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article></div>
+</div><script>
+document.querySelectorAll('.orden').forEach(function(s){s.addEventListener('change',function(){
+var l=s.closest('.tools').nextElementSibling,k=s.value,items=[].slice.call(l.children).filter(function(e){return e.tagName==='ARTICLE'});
+items.sort(function(a,b){var x=+a.dataset[k],y=+b.dataset[k];return k==='score'||k==='size'?y-x:x-y});
+items.forEach(function(e,i){l.appendChild(e);e.querySelector('.rank').textContent='#'+(i+1)});});});
+</script></body></html>

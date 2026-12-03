@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Murcia Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>*{box-sizing:border-box}body{margin:0}img{max-width:100%}:root{--bg:#f3f4ef;--surface:#fff;--ink:#1d221c;--muted:#5d665a;--line:#dfe3d8;--accent:#4b6b2f;--ochre:#b8862b;--good:#2f7d3e;--ok:#7a9a2e;--fair:#b8862b;--weak:#a2493b;--bar:#e6e9df;
+--display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;--body:"Public Sans",ui-sans-serif,system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141712;--surface:#1d211b;--ink:#e8ebe3;--muted:#a3ab9d;--line:#30362c;--accent:#9cc06b;--ochre:#e0b25a;--good:#5fbf6e;--ok:#a9c95a;--fair:#e0b25a;--weak:#e07a68;--bar:#2a2f27;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141712;--surface:#1d211b;--ink:#e8ebe3;--muted:#a3ab9d;--line:#30362c;--accent:#9cc06b;--ochre:#e0b25a;--good:#5fbf6e;--ok:#a9c95a;--fair:#e0b25a;--weak:#e07a68;--bar:#2a2f27;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);padding:12px max(16px,env(safe-area-inset-right,0px)) 40px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:860px;margin:0 auto}
+header h1{font:800 clamp(26px,6vw,40px)/1.05 var(--display);margin:8px 0 6px;text-wrap:balance}
+header p{color:var(--muted);margin:4px 0;max-width:65ch}
+.stamp{font:500 12px var(--mono);color:var(--ochre);letter-spacing:.04em;text-transform:uppercase}
+.site{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}.site a{font:600 13px var(--body);color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;background:var(--surface)}.site a[aria-current]{background:var(--accent);border-color:var(--accent);color:#fff}
+h2{font:700 21px var(--display);margin:28px 0 4px;display:flex;align-items:baseline;gap:8px}h2 span{font:500 13px var(--mono);color:var(--muted)}
+.note{color:var(--muted);font-size:13px;margin:0 0 8px;max-width:65ch}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:8px 0}
+summary{display:flex;gap:12px;padding:8px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.th{width:104px;height:78px;object-fit:cover;border-radius:7px;flex:none;background:var(--bar)}
+.sum{min-width:0;display:grid;gap:2px}.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.top strong{font:600 16px var(--body);font-variant-numeric:tabular-nums}
+.rank{margin-left:auto;font:500 12px var(--mono);color:var(--muted)}
+.score{font:800 15px var(--display);color:#fff;border-radius:6px;padding:1px 8px}
+.b-72{background:var(--good)}.b-60{background:var(--ok)}.b-48{background:var(--fair)}.b-0{background:var(--weak)}
+.new{font:600 11px var(--mono);color:#fff;background:var(--accent);border-radius:4px;padding:1px 6px}
+.line{font-size:14px}.mini{font-size:12px;color:var(--muted)}
+.body{padding:0 12px 12px;display:grid;gap:10px}.gal{display:flex;gap:6px;overflow-x:auto}.gal img{height:120px;border-radius:7px}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;margin:0}.feat div{min-width:0}
+.feat dt{font:500 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.feat dd{margin:0;overflow-wrap:anywhere}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:4px}.bars li{display:grid;grid-template-columns:90px 1fr 34px;align-items:center;gap:8px;font-size:13px}
+.bars i{height:8px;border-radius:4px;background:linear-gradient(90deg,var(--accent) var(--w),var(--bar) var(--w))}.bars b{font:500 13px var(--mono);text-align:right}
+.desc{margin:0;font-size:13px;color:var(--muted)}.go{justify-self:start;font-weight:600;color:var(--accent)}
+.tools{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:6px 0 10px}
+.tools label{display:grid;gap:2px;font:500 11px var(--mono);color:var(--muted);text-transform:uppercase}
+.tools select{font:15px var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 8px}
+a:focus-visible,summary:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}</style></head><body><div class="wrap">
+<nav class="site" aria-label="Searches"><a href="index.html">Houses to buy</a><a href="rent.html">Family rental</a><a href="studios.html" aria-current="page">Studios</a><a href="buildings.html">Buildings</a></nav>
+<header><div class="stamp">Updated 3 Dec 2026, 11:11</div><h1>Cheap studios in Murcia</h1><p>Studios on Idealista, pisos.com and Milanuncios (also small 1-bedroom flats up to 50 m²). To rent: up to €550 a month, within 20 minutes' walk of Santa María de Gracia. To buy: up to €90,000, within 30 minutes' walk of the city centre.</p>
+<p>Walking times are estimates: straight line plus 30 % for streets, at 4.8 km/h. Idealista hides the exact address, so its location is the map circle (about 200 m).</p></header>
+<h2 id="rent">Studios to rent <span>8</span></h2><p class="note">Up to €550 a month, 20 min walk or less from Santa María de Gracia. Score: price 45, walk 35, size 20, photos 5.</p>
+<div class="tools"><label>Sort by<select class="orden"><option value="score">Score</option><option value="price">Price</option><option value="min">Walk</option><option value="size">Size</option></select></label></div>
+<div class="lista"><article class="item" data-score="84" data-price="0" data-min="5" data-size="0"><details>
+<summary><span class="th"></span><div class="sum">
+<div class="top"><span class="score b-72">84</span><strong>€0/month</strong><span class="rank">#1</span></div>
+<div class="line">studio · 5 min walk to Santa María de Gracia</div><div class="mini">Murcia</div></div></summary>
+<div class="body">
+<dl class="feat"><div><dt>Price</dt><dd>€0/month</dd></div><div><dt>Size</dt><dd>?</dd></div><div><dt>Price per m²</dt><dd>?</dd></div><div><dt>Walk</dt><dd>5 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>Murcia</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Walk</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Size</span><i style="--w:40%"></i><b>4.0</b></li><li><span>Photos</span><i style="--w:0%"></i><b>0.0</b></li></ul>
+<p class="desc">tengo ingresos netos 1500 al mes y el negocio es nuevo 3 meses de antigüedad,  vengo de barcelona con mis nóminas y contrato de trabajo..es urgente</p>
+<a class="go" href="https://www.milanuncios.com/alquiler-de-pisos-en-murcia-murcia/busco-piso-o-estudio-624777806.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="76" data-price="430" data-min="13" data-size="35"><details>
+<summary><img class="th" src="img/04ecf1a4d965afd68aaf_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">76</span><strong>€430/month</strong><span class="rank">#2</span></div>
+<div class="line">35 m² · studio · 13 min walk to Santa María de Gracia</div><div class="mini">Avenida de la Constitución s/n, San Miguel, Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/dacee2cef54eaf9d119a_0.jpg" alt="" loading="lazy"><img src="img/e46e83d16a4754b07bd3_0.jpg" alt="" loading="lazy"><img src="img/afb87b4a45b4dd4bc7d7_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€430/month</dd></div><div><dt>Size</dt><dd>35 m²</dd></div><div><dt>Price per m²</dt><dd>€12</dd></div><div><dt>Walk</dt><dd>13 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>Avenida de la Constitución s/n, San Miguel, Murcia</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:82%"></i><b>8.2</b></li><li><span>Walk</span><i style="--w:71%"></i><b>7.1</b></li><li><span>Size</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Photos</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Disponible en alquiler este encantador estudio, recientemente reformado, te ofrece todo lo que necesitas para vivir cómodamente, espacio distribuido en un salón-cocina-dormitorio con un gran armario empotrado y un cuarto de baño completo. Ubicado a escasos metros de El Corte Inglés, tendrás todo a tu alcance: tiendas, restaurantes, y servicios. La vivienda está totalmente amueblada, lista para entrar a vivir desde el primer día. Los gastos de comunidad y AGUA están incluidos en el precio. El edificio, construido en 1966, se encuentra en buen estado y es apto para personas con movilidad reducid…</p>
+<a class="go" href="https://www.idealista.com/inmueble/106042656/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="75" data-price="400" data-min="6" data-size="16"><details>
+<summary><img class="th" src="img/a5191bdb868c2c6639da_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">75</span><strong>€400/month</strong><span class="rank">#3</span></div>
+<div class="line">16 m² · 1 bed · 6 min walk to Santa María de Gracia</div><div class="mini">Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/6d40319ef87ed6a48d5a_0.jpg" alt="" loading="lazy"><img src="img/22dbff73191a7b736093_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€400/month</dd></div><div><dt>Size</dt><dd>16 m²</dd></div><div><dt>Price per m²</dt><dd>€25</dd></div><div><dt>Walk</dt><dd>6 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>Murcia</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:93%"></i><b>9.3</b></li><li><span>Walk</span><i style="--w:96%"></i><b>9.6</b></li><li><span>Size</span><i style="--w:10%"></i><b>1.0</b></li><li><span>Photos</span><i style="--w:30%"></i><b>3.0</b></li></ul>
+<p class="desc">se alquile un habitacion.
+orientación la opinión.
+622 299 275 wats app</p>
+<a class="go" href="https://www.milanuncios.com/alquiler-de-pisos-en-murcia-murcia/centro-pl-prof-tierno-galvan-610187925.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="68" data-price="450" data-min="16" data-size="35"><details>
+<summary><img class="th" src="img/3b680c43a16e12b70bd0_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">68</span><strong>€450/month</strong><span class="rank">#4</span></div>
+<div class="line">35 m² · studio · 16 min walk to Santa María de Gracia</div><div class="mini">Calle Libertad, Zona Juan Carlos I - Avenida de Europa, Murc</div></div></summary>
+<div class="body"><div class="gal"><img src="img/49385693b849725c0487_0.jpg" alt="" loading="lazy"><img src="img/6c822466bad644696ff8_0.jpg" alt="" loading="lazy"><img src="img/e462f60afb43772a5d08_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€450/month</dd></div><div><dt>Size</dt><dd>35 m²</dd></div><div><dt>Price per m²</dt><dd>€13</dd></div><div><dt>Walk</dt><dd>16 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>Calle Libertad, Zona Juan Carlos I - Avenida de Europa, Murcia</dd></div><div><dt>Location</dt><dd>approx. (±267 m)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:75%"></i><b>7.5</b></li><li><span>Walk</span><i style="--w:57%"></i><b>5.7</b></li><li><span>Size</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Photos</span><i style="--w:70%"></i><b>7.0</b></li></ul>
+<p class="desc">Magnifico estudio junto a la confitería Luis Miguel! ¡Descubre tu nuevo hogar en Murcia! Te presentamos un encantador estudio en alquiler, ubicado en una zona tranquila y a tan solo 10 minutos del vibrante centro de la ciudad. Este acogedor espacio de 35 m² construidos (30 m² útiles) está diseñado para ofrecerte el máximo confort y funcionalidad. Disfruta de una cama abatible que optimiza el espacio, un baño completo y una cocina tipo Office equipada con todos los electrodomésticos necesarios para tu día a día. El estudio cuenta con aire acondicionado y calefacción, garantizando tu comodidad d…</p>
+<a class="go" href="https://www.idealista.com/inmueble/31345363/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="62" data-price="450" data-min="19" data-size="31"><details>
+<summary><img class="th" src="img/e1acea7b91a321a83073_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">62</span><strong>€450/month</strong><span class="rank">#5</span></div>
+<div class="line">31 m² · studio · 19 min walk to Santa María de Gracia</div><div class="mini">Calle libertad s/n, Zona Juan Carlos I - Avenida de Europa, </div></div></summary>
+<div class="body"><div class="gal"><img src="img/e0ac7b0e6efde71b52cb_0.jpg" alt="" loading="lazy"><img src="img/873b13846c3d5d00db31_0.jpg" alt="" loading="lazy"><img src="img/78dd750aad83dec9c351_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€450/month</dd></div><div><dt>Size</dt><dd>31 m²</dd></div><div><dt>Price per m²</dt><dd>€15</dd></div><div><dt>Walk</dt><dd>19 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>Calle libertad s/n, Zona Juan Carlos I - Avenida de Europa, Murcia</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:75%"></i><b>7.5</b></li><li><span>Walk</span><i style="--w:44%"></i><b>4.4</b></li><li><span>Size</span><i style="--w:54%"></i><b>5.4</b></li><li><span>Photos</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Esta disponible ya. Se alquila bonito estudio junto al príncipe de Asturias confitería Luis Miguel, segunda planta sin ascensor edificio reformado con buenas calidades se requiere buena documentación para alquilar con nómina o aval padres inmobiliaria Murcia joven. información.</p>
+<a class="go" href="https://www.idealista.com/inmueble/91172483/" target="_blank" rel="noopener">Open the listing on idealista ↗</a>
+</div></details></article><article class="item" data-score="57" data-price="550" data-min="11" data-size="35"><details>
+<summary><img class="th" src="img/45bc3b957f5f2bdcb550_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">57</span><strong>€550/month</strong><span class="rank">#6</span></div>
+<div class="line">35 m² · studio · 11 min walk to Santa María de Gracia</div><div class="mini">Zona Juan Carlos I - Avenida de Europa, Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/c24d94f3f479a5ebd673_0.jpg" alt="" loading="lazy"><img src="img/5dd37cd49e67c486a595_0.jpg" alt="" loading="lazy"><img src="img/5d884d6434454340decb_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€550/month</dd></div><div><dt>Size</dt><dd>35 m²</dd></div><div><dt>Price per m²</dt><dd>€16</dd></div><div><dt>Walk</dt><dd>11 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>Zona Juan Carlos I - Avenida de Europa, Murcia</dd></div><div><dt>Location</dt><dd>approx. (±250 m)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:30%"></i><b>3.0</b></li><li><span>Walk</span><i style="--w:79%"></i><b>7.9</b></li><li><span>Size</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Photos</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Alquiler de amplio estudio en juan carlos i junto al zig-zag, totalmente amueblado, suelo de gres, aire acondicionado. Imprescindible nomina de trabajo, no se aceptan mascotas gastos de comunidad incluidos.</p>
+<a class="go" href="https://www.idealista.com/inmueble/33801844/" target="_blank" rel="noopener">Open the listing on idealista ↗</a><a class="go" href="https://www.pisos.com/alquilar/estudio-juan_carlos_i30007-68425356930_100500/" target="_blank" rel="noopener">Same flat on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="53" data-price="525" data-min="15" data-size="35"><details>
+<summary><img class="th" src="img/5a70d77a624d793f67ff_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">53</span><strong>€525/month</strong><span class="rank">#7</span></div>
+<div class="line">35 m² · studio · 15 min walk to Santa María de Gracia</div><div class="mini">San Nicolás (Distrito Centro. Murcia Capital)</div></div></summary>
+<div class="body"><div class="gal"><img src="img/869cef4629c8575e20b1_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€525/month</dd></div><div><dt>Size</dt><dd>35 m²</dd></div><div><dt>Price per m²</dt><dd>€15</dd></div><div><dt>Walk</dt><dd>15 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>San Nicolás (Distrito Centro. Murcia Capital)</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:43%"></i><b>4.3</b></li><li><span>Walk</span><i style="--w:62%"></i><b>6.2</b></li><li><span>Size</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Photos</span><i style="--w:20%"></i><b>2.0</b></li></ul>
+<p class="desc">Alquiler de estudio en el centro, san nicolás, junto plaza mayor, estudio en planta baja amueblado diáfano 30m, cocina americana, ...</p>
+<a class="go" href="https://www.pisos.com/alquilar/estudio-centro_san_nicolas-70096289142_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="49" data-price="525" data-min="18" data-size="35"><details>
+<summary><img class="th" src="img/771a8228fd1e4aa7889a_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-48">49</span><strong>€525/month</strong><span class="rank">#8</span></div>
+<div class="line">35 m² · studio · 18 min walk to Santa María de Gracia</div><div class="mini">San Nicolás (Distrito Centro. Murcia Capital)</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a4a623dedf90d7e7b35a_0.jpg" alt="" loading="lazy"><img src="img/63f1c0579fd0e65107a2_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€525/month</dd></div><div><dt>Size</dt><dd>35 m²</dd></div><div><dt>Price per m²</dt><dd>€15</dd></div><div><dt>Walk</dt><dd>18 min to Santa María de Gracia</dd></div><div><dt>Area</dt><dd>San Nicolás (Distrito Centro. Murcia Capital)</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:43%"></i><b>4.3</b></li><li><span>Walk</span><i style="--w:49%"></i><b>4.9</b></li><li><span>Size</span><i style="--w:68%"></i><b>6.8</b></li><li><span>Photos</span><i style="--w:30%"></i><b>3.0</b></li></ul>
+<p class="desc">Alquiler estudio en planta baja, plaza de san nicolas &amp;quot;edificio estudios&amp;quot; junto a la iglesia de san nicolas y plaza mayor Suelo ...</p>
+<a class="go" href="https://www.pisos.com/alquilar/estudio-centro_san_nicolas-70080403080_100500/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article></div><h2 id="buy">Studios to buy <span>4</span></h2><p class="note">Up to €90,000, 30 min walk or less from the Cathedral. Score: price 45, walk 35, size 20, photos 5.</p>
+<div class="tools"><label>Sort by<select class="orden"><option value="score">Score</option><option value="price">Price</option><option value="min">Walk</option><option value="size">Size</option></select></label></div>
+<div class="lista"><article class="item" data-score="95" data-price="39000" data-min="15" data-size="50"><details>
+<summary><img class="th" src="img/e4d91a78b17224e2cbec_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">95</span><strong>€39,000</strong><span class="rank">#1</span></div>
+<div class="line">50 m² · 1 bed · 15 min walk to the city centre (Cathedral)</div><div class="mini">Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/dcc07ad7d4a9097fd331_0.jpg" alt="" loading="lazy"><img src="img/5cde4ba5d37f39836b29_0.jpg" alt="" loading="lazy"><img src="img/ae55aeddeaed69674137_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€39,000</dd></div><div><dt>Size</dt><dd>50 m²</dd></div><div><dt>Price per m²</dt><dd>€780</dd></div><div><dt>Walk</dt><dd>15 min to the city centre (Cathedral)</dd></div><div><dt>Area</dt><dd>Murcia</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Walk</span><i style="--w:85%"></i><b>8.5</b></li><li><span>Size</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Photos</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">Ref: CL-01477-0001. Vivienda en el municipio de Murcia, provincia de Murcia. Se trata de un piso de 51 m² distribuidos en varias dependencias. El inmueble se encuentra en una zona tranquila, rodeado por viviendas residenciales de similares características. Cuenta con fácil acceso a la carretera y otros nudos de comunicación. Cercano a establecimientos y comercios de la zona.
+
+Con nuestros servicios podrá encontrar el piso que necesita y asegurar su inversión con el mejor de los asesoramientos especializados. Empiece ahora mismo pidiendo más información. Un responsable cercano a usted le atende…</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-pisos-en-murcia-murcia/murcia-capital-508281503.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article><article class="item" data-score="77" data-price="34000" data-min="16" data-size="16"><details>
+<summary><img class="th" src="img/6534018e83a404e318f8_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">77</span><strong>€34,000</strong><span class="rank">#2</span></div>
+<div class="line">16 m² · studio · 16 min walk to the city centre (Cathedral)</div><div class="mini">Calle José Castaño, El Carmen, Murcia</div></div></summary>
+<div class="body"><div class="gal"><img src="img/a2a9bb8535bb1cf6042d_0.jpg" alt="" loading="lazy"><img src="img/a56355c2fc9af4b810c4_0.jpg" alt="" loading="lazy"><img src="img/06f59f2734b4adbd52cc_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€34,000</dd></div><div><dt>Size</dt><dd>16 m²</dd></div><div><dt>Price per m²</dt><dd>€2,125</dd></div><div><dt>Walk</dt><dd>16 min to the city centre (Cathedral)</dd></div><div><dt>Area</dt><dd>Calle José Castaño, El Carmen, Murcia</dd></div><div><dt>Location</dt><dd>approx. (±167 m)</dd></div><div><dt>Source</dt><dd>idealista</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Walk</span><i style="--w:82%"></i><b>8.2</b></li><li><span>Size</span><i style="--w:10%"></i><b>1.0</b></li><li><span>Photos</span><i style="--w:100%"></i><b>10.0</b></li></ul>
+<p class="desc">¡OPORTUNIDAD EN EL BARRIO DEL CARMEN, JUNTO A INAQUA! Se ofrece *almacén de 16 m², situado en **calle José Castaño*, en el Barrio del Carmen, junto a Inacua, en una zona tranquila y con todos los servicios necesarios a su alrededor, a tan solo unos minutos del centro de Murcia. El inmueble se encuentra en *planta baja* y dispone de una distribución funcional que aprovecha al máximo el espacio disponible. Cuenta con una *zona de salón-cocina, una habitación ubicada en un práctico altillo y un cuarto de baño portátil. Además, dispone de **suministro de luz*. Su ubicación es uno de sus grandes at…</p>
+<a class="go" href="https://www.idealista.com/inmueble/112913619/" target="_blank" rel="noopener">Open the listing on idealista ↗</a><a class="go" href="https://www.pisos.com/comprar/estudio-sur_el_carmen30002-68365784473_529699/" target="_blank" rel="noopener">Same flat on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="74" data-price="66000" data-min="14" data-size="40"><details>
+<summary><img class="th" src="img/925c475f3ec1af16e28b_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-72">74</span><strong>€66,000</strong><span class="rank">#3</span></div>
+<div class="line">40 m² · 1 bed · 14 min walk to the city centre (Cathedral)</div><div class="mini">El Carmen (Distrito Sur. Murcia Capital)</div></div></summary>
+<div class="body"><div class="gal"><img src="img/5292245a5668843a251e_0.jpg" alt="" loading="lazy"></div>
+<dl class="feat"><div><dt>Price</dt><dd>€66,000</dd></div><div><dt>Size</dt><dd>40 m²</dd></div><div><dt>Price per m²</dt><dd>€1,650</dd></div><div><dt>Walk</dt><dd>14 min to the city centre (Cathedral)</dd></div><div><dt>Area</dt><dd>El Carmen (Distrito Sur. Murcia Capital)</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>pisos.com</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:65%"></i><b>6.5</b></li><li><span>Walk</span><i style="--w:88%"></i><b>8.8</b></li><li><span>Size</span><i style="--w:85%"></i><b>8.5</b></li><li><span>Photos</span><i style="--w:20%"></i><b>2.0</b></li></ul>
+<p class="desc">Increíble oportunidad de inversión en el barrio el carmen, una zona inmejorable con todos los servicios y a un paso del centro de ...</p>
+<a class="go" href="https://www.pisos.com/comprar/apartamento-sur_el_carmen30002-59231303417_518961/" target="_blank" rel="noopener">Open the listing on pisos.com ↗</a>
+</div></details></article><article class="item" data-score="71" data-price="57085" data-min="5" data-size="22"><details>
+<summary><img class="th" src="img/755f174ec3d371ca2998_0.jpg" alt=""><div class="sum">
+<div class="top"><span class="score b-60">71</span><strong>€57,085</strong><span class="rank">#4</span></div>
+<div class="line">22 m² · 1 bed · 5 min walk to the city centre (Cathedral)</div><div class="mini">Murcia</div></div></summary>
+<div class="body">
+<dl class="feat"><div><dt>Price</dt><dd>€57,085</dd></div><div><dt>Size</dt><dd>22 m²</dd></div><div><dt>Price per m²</dt><dd>€2,595</dd></div><div><dt>Walk</dt><dd>5 min to the city centre (Cathedral)</dd></div><div><dt>Area</dt><dd>Murcia</dd></div><div><dt>Location</dt><dd>from the ad map</dd></div><div><dt>Source</dt><dd>milanuncios</dd></div><div><dt>First seen</dt><dd>03/12/2026</dd></div></dl>
+<ul class="bars"><li><span>Price</span><i style="--w:80%"></i><b>8.0</b></li><li><span>Walk</span><i style="--w:100%"></i><b>10.0</b></li><li><span>Size</span><i style="--w:18%"></i><b>1.8</b></li><li><span>Photos</span><i style="--w:10%"></i><b>1.0</b></li></ul>
+<p class="desc">Ref: YEL_2563. 🚨 ATENCIÓN INVERSORES – VENTA DE DEUDA CON GARANTÍA HIPOTECARIA 🚨
+
+📌 Importante:
+No se vende la propiedad. Se vende exclusivamente la deuda hipotecaria, pasando el comprador a ser el acreedor, con la vivienda como garantía del crédito.
+
+💼 Operación interesante para inversores, con opciones de recuperación mediante negociación con el deudor, dación en pago o procedimiento judicial.
+
+📞 Contacta para más información y condiciones de la operación.</p>
+<a class="go" href="https://www.milanuncios.com/venta-de-pisos-en-murcia-murcia/murcia-capital-577342959.htm" target="_blank" rel="noopener">Open the listing on milanuncios ↗</a>
+</div></details></article></div></div><script>
+document.querySelectorAll('.orden').forEach(function(s){s.addEventListener('change',function(){
+var l=s.closest('.tools').nextElementSibling,k=s.value,items=[].slice.call(l.children).filter(function(e){return e.tagName==='ARTICLE'});
+items.sort(function(a,b){var x=+a.dataset[k],y=+b.dataset[k];return k==='score'||k==='size'?y-x:x-y});
+items.forEach(function(e,i){l.appendChild(e);e.querySelector('.rank').textContent='#'+(i+1)});});});
+</script></body></html>
